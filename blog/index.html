@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksplorasi Teknologi Modern: IoT, SaaS, Blockchain, VR & AR | Rahmah Aulia Ramadhani</title>
+<style>
+:root{--b:#1a3c6e;--b2:#2f6fd0;--bg:#f4f7fc;--tx:#1f2937;--mu:#6b7280;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.75;font-size:17px}
+a{color:var(--b2)}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:#f59e0b;z-index:99}
+nav{position:sticky;top:0;background:var(--b);z-index:50;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:10px}
+nav a{color:#fff;text-decoration:none;font-size:14px;padding:5px 12px;border-radius:20px}
+nav a:hover{background:rgba(255,255,255,.18)}
+header{background:linear-gradient(135deg,var(--b),var(--b2));color:#fff;text-align:center;padding:70px 20px 80px}
+header h1{font-size:clamp(1.7rem,4vw,2.6rem);max-width:800px;margin:0 auto 12px;line-height:1.3}
+header p{opacity:.92;max-width:640px;margin:0 auto}
+.by{margin-top:18px;font-size:15px;opacity:.85}
+main{max-width:1000px;margin:0 auto;padding:0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:-40px 0 50px}
+.card{background:var(--w);border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(26,60,110,.12);transition:.25s;text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(26,60,110,.2)}
+.card .ic{font-size:52px;text-align:center;padding:28px 0;background:linear-gradient(135deg,#dbe8ff,#eef4ff)}
+.card .bd{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{color:var(--b);margin-bottom:6px;font-size:1.15rem}
+.card p{font-size:15px;color:var(--mu);flex:1}
+.card span{margin-top:12px;color:var(--b2);font-weight:600;font-size:14px}
+section.topic{background:var(--w);border-radius:16px;padding:32px 30px;margin-bottom:28px;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+.topic h2{color:var(--b);font-size:1.6rem;border-bottom:3px solid var(--b2);padding-bottom:8px;margin-bottom:16px}
+.topic h2 em{font-style:normal;background:var(--b);color:#fff;border-radius:8px;padding:0 10px;margin-right:8px;font-size:1.1rem}
+.topic h3{color:var(--b);margin:20px 0 8px;font-size:1.1rem}
+.topic p{margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.chips b{background:#e6eefc;color:var(--b);padding:4px 14px;border-radius:20px;font-size:14px;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pro,.con{border-radius:12px;padding:14px 18px;font-size:15px}
+.pro{background:#e8f7ee;border-left:5px solid #22a559}.con{background:#fdeeee;border-left:5px solid #d64545}
+.pro h4,.con h4{margin-bottom:4px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+.fact{background:#fff8e1;border-left:5px solid #f59e0b;border-radius:10px;padding:12px 16px;margin-top:14px;font-size:15px}
+.tw{overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th{background:var(--b);color:#fff;text-align:left;padding:12px}
+td{padding:12px;border:1px solid #d6deeb;vertical-align:top}
+tr:nth-child(even) td{background:#f4f8ff}
+.vid{position:relative;padding-bottom:56.25%;height:0;margin-top:10px;border-radius:12px;overflow:hidden}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cap{font-size:13.5px;color:var(--mu);font-style:italic;margin:6px 0 16px}
+details{background:#f4f8ff;border-radius:10px;padding:12px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;color:var(--b)}
+.q{margin:14px 0}.q button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 14px;border:1px solid #cbd5e1;background:#fff;border-radius:10px;cursor:pointer;font-size:15px}
+.q button:hover{background:#eef4ff}.q button.ok{background:#d1f5df;border-color:#22a559}.q button.no{background:#fde0e0;border-color:#d64545}
+#skor{font-weight:700;color:var(--b);margin-top:10px}
+.ref li{margin-bottom:12px;padding-left:40px;text-indent:-40px;font-size:15px;word-break:break-word;list-style:none}
+.ref h3{margin-top:18px}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit}
+button.send{background:var(--b2);color:#fff;border:0;padding:12px;border-radius:10px;font-size:16px;font-weight:600;cursor:pointer}
+button.send:hover{background:var(--b)}
+footer{background:var(--b);color:#fff;text-align:center;padding:28px 16px;font-size:14px;margin-top:40px}
+#top{position:fixed;right:18px;bottom:18px;background:var(--b2);color:#fff;border:0;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;display:none}
+.card .th{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+figure{margin:0 0 18px}figure img{width:100%;max-height:380px;object-fit:cover;border-radius:12px;cursor:zoom-in;display:block}
+figcaption{font-size:13px;color:var(--mu);font-style:italic;text-align:center;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:200;cursor:zoom-out;padding:20px}
+#lb img{max-width:100%;max-height:100%;border-radius:10px}
+body.dark{--bg:#0b1220;--tx:#e5e7eb;--w:#162033;--mu:#9aa8bd}
+body.dark nav,body.dark footer{background:#0d1b33}
+body.dark header{background:linear-gradient(135deg,#0d1b33,#1f4aa8)}
+body.dark .topic h2,body.dark .topic h3,body.dark .card h3,body.dark summary,body.dark #skor{color:#9cc2ff}
+body.dark .chips b,body.dark details,body.dark tr:nth-child(even) td{background:#1d2b44;color:#e5e7eb}
+body.dark .card .ic{background:#1d2b44}
+body.dark td{border-color:#2c3c5a}
+body.dark .q button,body.dark input,body.dark select,body.dark textarea{background:#1d2b44;color:#e5e7eb;border-color:#2c3c5a}
+body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .fact{background:#3a3217}body.dark .intinya{background:#1b2a4a}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}.card.in:hover{transform:translateY(-6px)}
+.intinya{background:#e8f0fe;border-left:5px solid var(--b2);border-radius:10px;padding:12px 16px;margin:0 0 16px;font-size:15px}
+.blk{border:2px solid #22a559;border-radius:12px;padding:12px;margin:8px 0;transition:.3s}.blk.bad{border-color:#d64545;background:rgba(214,69,69,.1)}
+.blk code{font-size:13px;word-break:break-all;display:block;margin-top:4px}.blk .st{font-weight:600;margin-top:6px}
+.cmp{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:8px 0}.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .top{clip-path:inset(0 calc(100% - var(--p)) 0 0)}.cmp span{position:absolute;top:10px;background:rgba(0,0,0,.65);color:#fff;padding:2px 12px;border-radius:12px;font-weight:700;font-size:14px}.cmp .l{left:10px}.cmp .r{right:10px}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.gc{min-height:96px;border:0;border-radius:14px;padding:14px;background:linear-gradient(135deg,var(--b2),var(--b));color:#fff;font:600 16px 'Segoe UI',Arial,sans-serif;cursor:pointer;transition:.2s}
+.gc.on{background:#fff8e1;color:#1f2937;font-weight:400;font-size:14px;outline:2px solid #f59e0b}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:640px){.two{grid-template-columns:1fr}section.topic{padding:22px 18px}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav>
+  <a href="#beranda">Beranda</a><a href="#iot">IoT</a><a href="#saas">SaaS</a><a href="#blockchain">Blockchain</a>
+  <a href="#vr">VR</a><a href="#ar">AR</a><a href="#perbandingan">AR vs VR</a><a href="#video">Video</a>
+  <a href="#glosarium">Glosarium</a><a href="#kuis">Kuis</a><a href="#referensi">Referensi</a><a href="#saran">Kritik &amp; Saran</a>
+<a href="#" id="dm" role="button">🌙 Mode</a>
+</nav>
+
+<header id="beranda">
+  <h1>Eksplorasi Teknologi Modern: IoT, SaaS, Blockchain, VR &amp; AR</h1>
+  <p>Pengertian, contoh penerapan, dan perbandingan kekuatan AR dibandingkan VR dalam bahasa yang mudah dipahami.</p>
+  <p style="margin-top:14px;font-size:1.15rem">Mari kenalan dengan <b id="tp" style="border-right:2px solid #fff;padding-right:3px"></b></p>
+  <div class="by">✍️ Rahmah Aulia Ramadhani &bull; Sistem Informasi, UIN Sumatera Utara &bull; Desember 2026</div>
+</header>
+
+<main>
+  <div class="cards">
+    <a class="card" href="#iot"><img class="th" src="IOT.jpeg" alt="Ilustrasi IoT" loading="lazy"><div class="bd"><h3>Internet of Things</h3><p>Benda sehari-hari yang terhubung internet dan bisa saling bertukar data.</p><span>Baca selengkapnya →</span></div></a>
+    <a class="card" href="#saas"><img class="th" src="sas.jpeg" alt="Ilustrasi SaaS" loading="lazy"><div class="bd"><h3>Software as a Service</h3><p>Aplikasi yang langsung dipakai lewat internet tanpa instal dan tanpa server sendiri.</p><span>Baca selengkapnya →</span></div></a>
+    <a class="card" href="#blockchain"><img class="th" src="BC.jpeg" alt="Ilustrasi Blockchain" loading="lazy"><div class="bd"><h3>Blockchain</h3><p>Buku catatan digital terdistribusi yang transparan dan sulit dimanipulasi.</p><span>Baca selengkapnya →</span></div></a>
+    <a class="card" href="#vr"><img class="th" src="VR.jpeg" alt="Ilustrasi Virtual Reality" loading="lazy"><div class="bd"><h3>Virtual Reality</h3><p>Dunia virtual tiga dimensi yang membuat pengguna merasa benar-benar berada di dalamnya.</p><span>Baca selengkapnya →</span></div></a>
+    <a class="card" href="#ar"><img class="th" src="AR.jpeg" alt="Ilustrasi Augmented Reality" loading="lazy"><div class="bd"><h3>Augmented Reality</h3><p>Objek digital yang ditambahkan ke dunia nyata lewat layar atau lensa pintar.</p><span>Baca selengkapnya →</span></div></a>
+    <a class="card" href="#perbandingan"><img class="th" src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy"><div class="bd"><h3>Kekuatan AR vs VR</h3><p>Tabel perbandingan keunggulan AR dibandingkan VR.</p><span>Baca selengkapnya →</span></div></a>
+  </div>
+
+  <section class="topic" id="iot">
+    <h2><em>01</em>Pengertian Internet of Things (IoT)</h2>
+    <figure><img src="IOT.jpeg" alt="Penerapan Internet of Things" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Penerapan Internet of Things</figcaption></figure>
+    <div class="intinya">📌 <b>Intinya:</b> Benda sehari-hari + sensor + internet = bisa saling bertukar data dan dikendalikan dari jauh.</div>
+    <p>Internet of Things (IoT) adalah jaringan objek fisik (“things”) yang dilengkapi sensor, aktuator, RFID, perangkat lunak, penyimpanan, dan tautan komunikasi untuk mengumpulkan data, menganalisisnya, serta memantau dan mengendalikan lingkungan yang ditargetkan. IoT menghubungkan jaringan informasi dengan objek dan lokasi nyata untuk memenuhi kebutuhan di masa mendatang.</p>
+    <h3>Cara kerja singkat</h3>
+    <ol><li><b>Sensor</b> menangkap data (suhu, gerak, lokasi, detak jantung).</li><li><b>Konektivitas</b> mengirim data lewat Wi-Fi, Bluetooth, atau jaringan seluler.</li><li><b>Pemrosesan</b> dilakukan di cloud atau perangkat itu sendiri.</li><li><b>Aksi/tampilan</b>: pengguna menerima notifikasi atau perangkat bergerak otomatis.</li></ol>
+    <h3>Contoh penerapan IoT</h3>
+    <div class="chips"><b>🏠 Smart Home</b><b>🩺 Healthcare</b><b>🏭 Industrial IoT</b><b>🚗 Transportasi Cerdas</b><b>🌾 Smart Agriculture</b><b>🏙️ Smart City</b></div>
+    <ul>
+      <li><b>Rumah Pintar (Smart Home):</b> lampu pintar, kamera keamanan, dan termostat yang dikontrol lewat aplikasi. Contoh: Google Nest, Amazon Echo (Alexa).</li>
+      <li><b>Kesehatan (Healthcare):</b> perangkat medis yang memantau kondisi pasien dan mengirim data ke dokter secara <i>real-time</i>. Contoh: Fitbit, monitor tekanan darah pintar.</li>
+      <li><b>Industri (IIoT):</b> sensor pabrik untuk memantau mesin dan proses produksi. Contoh: sistem <i>predictive maintenance</i>.</li>
+      <li><b>Transportasi Cerdas:</b> kendaraan terhubung dengan GPS, sensor jalan, dan aplikasi navigasi. Contoh: mobil otonom seperti Tesla.</li>
+      <li><b>Pertanian Cerdas:</b> sensor kelembapan tanah, suhu, dan kebutuhan tanaman. Contoh: irigasi otomatis berbasis IoT.</li>
+      <li><b>Kota Pintar:</b> pengelolaan lalu lintas, pencahayaan jalan, dan pengumpulan sampah. Contoh: parkir cerdas dan lampu lalu lintas pintar.</li>
+    </ul>
+    <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Otomatisasi, efisiensi waktu dan energi, serta pemantauan jarak jauh.</div><div class="con"><h4>⚠️ Tantangan</h4>Keamanan data, privasi, dan ketergantungan pada jaringan internet.</div></div>
+    <div class="fact">💡 <b>Tahukah kamu?</b> Jam tangan pintar yang kamu pakai sudah termasuk perangkat IoT, karena sensornya mengirim data ke aplikasi di ponsel.</div>
+  </section>
+
+  <section class="topic" id="saas">
+    <h2><em>02</em>Pengertian Software as a Service (SaaS)</h2>
+    <figure><img src="sas.jpeg" alt="Ilustrasi layanan SaaS" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi layanan SaaS</figcaption></figure>
+    <div class="intinya">📌 <b>Intinya:</b> Aplikasi tinggal dipakai lewat internet: bayar langganan, tanpa instal, tanpa server sendiri.</div>
+    <p>SaaS adalah layanan berbasis cloud yang memungkinkan pelanggan mengakses perangkat lunak yang disediakan oleh <i>cloud provider</i>. Siapa saja dapat memanfaatkannya tanpa membangun server atau infrastruktur baru. Perangkat lunak disimpan di pusat data dan dikelola penyedia SaaS, sehingga pengguna hanya memerlukan koneksi jaringan untuk menikmati layanan melalui internet atau jaringan nirkabel.</p>
+    <p>Aplikasi SaaS tumbuh pesat dalam sepuluh tahun terakhir karena menghapus rintangan menjangkau pengguna, memungkinkan interaksi langsung, dan semakin terintegrasi dalam aktivitas bisnis maupun kehidupan sehari-hari melalui analisis bisnis dan penawaran harga yang kreatif.</p>
+    <h3>Ciri-ciri SaaS</h3>
+    <ul><li>Diakses lewat browser atau aplikasi, tanpa instalasi rumit.</li><li>Biaya berlangganan (bulanan/tahunan), bukan membeli lisensi sekali bayar.</li><li>Pembaruan dan perawatan dilakukan penyedia layanan.</li></ul>
+    <h3>Contoh aplikasi SaaS</h3>
+    <div class="chips"><b>Google Workspace</b><b>Microsoft Office 365</b><b>Salesforce</b><b>Dropbox</b></div>
+    <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Hemat biaya infrastruktur, mudah diakses dari mana saja, dan selalu versi terbaru.</div><div class="con"><h4>⚠️ Tantangan</h4>Butuh internet stabil dan data tersimpan pada penyedia layanan.</div></div>
+  </section>
+
+  <section class="topic" id="blockchain">
+    <h2><em>03</em>Pengertian Blockchain</h2>
+    <figure><img src="BC.jpeg" alt="Ilustrasi teknologi blockchain" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi teknologi blockchain</figcaption></figure>
+    <div class="intinya">📌 <b>Intinya:</b> Buku catatan digital yang salinannya dipegang banyak komputer, sehingga sangat sulit dipalsukan.</div>
+    <p>Blockchain adalah inovasi pencatatan digital yang tersebar: transaksi disimpan secara permanen dan jelas di berbagai <i>node</i>, sehingga dapat dipastikan keakuratannya tanpa memerlukan pihak berwenang sentral. Teknologi ini dianggap sebagai katalis perubahan global dan dimanfaatkan institusi keuangan untuk meningkatkan inisiatif digitalisasi mereka.</p>
+    <h3>Gambaran sederhana</h3>
+    <p>Bayangkan buku catatan kelas yang salinannya dipegang semua murid. Satu orang tidak bisa mengubah catatan sendirian, karena salinan lain akan menolaknya. Itulah ide dasar blockchain: data tersimpan di banyak tempat dan saling memverifikasi.</p>
+    <h3>4 jenis blockchain &amp; contohnya</h3>
+    <table style="min-width:0"><tr><th>Jenis</th><th>Contoh</th></tr>
+      <tr><td><b>Publik</b></td><td>Bitcoin, Litecoin, Ethereum</td></tr>
+      <tr><td><b>Privat</b></td><td>Hyperledger, Corda, MultiChain</td></tr>
+      <tr><td><b>Konsorsium</b></td><td>Hyperledger, Corda, Quorum</td></tr>
+      <tr><td><b>Hibrida</b></td><td>Dragonchain</td></tr></table>
+    <div class="two" style="margin-top:14px"><div class="pro"><h4>✅ Kelebihan</h4>Transparan, aman, dan data sulit diubah.</div><div class="con"><h4>⚠️ Tantangan</h4>Konsumsi energi, skalabilitas, dan regulasi yang masih berkembang.</div></div>
+      <h3>🧪 Coba sendiri: simulasi blockchain mini</h3>
+    <p>Ubah isi salah satu blok, lalu lihat apa yang terjadi pada blok-blok sesudahnya. (Hash di sini versi sederhana, khusus untuk simulasi.)</p>
+    <div id="bcs"></div><button class="send" id="bcr" style="margin-top:10px;padding:8px 20px">Reset</button>
+  </section>
+
+  <section class="topic" id="vr">
+    <h2><em>04</em>Pengertian Virtual Reality (VR)</h2>
+    <figure><img src="VR.jpeg" alt="Ilustrasi Virtual Reality" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi Virtual Reality</figcaption></figure>
+    <div class="intinya">📌 <b>Intinya:</b> Pindah sepenuhnya ke dunia virtual lewat headset.</div>
+    <p><b>Virtual Reality (VR)</b> adalah teknologi yang menciptakan lingkungan tiga dimensi buatan komputer sehingga pengguna merasa seakan-akan berada di dalamnya. VR kini menawarkan potensi besar karena telah mengatasi tantangan teknis yang sebelumnya menghalangi penerimaan luas di kalangan peneliti dan pengguna.</p>
+    <h3>Tiga jenis VR</h3>
+    <ul>
+      <li><b>Sepenuhnya imersif:</b> gambar ditampilkan lewat headset VR (HMD), perangkat kontrol, sensor gerakan, atau proyeksi besar, sehingga pengguna merasa dipindahkan ke dunia virtual.</li>
+      <li><b>Semi-imersif:</b> grafis tiga dimensi dari komputer berperforma tinggi yang terhubung ke layar besar.</li>
+      <li><b>Non-imersif:</b> mengandalkan layar, keyboard, dan mouse.</li>
+    </ul>
+    <h3>Contoh produk VR</h3>
+    <div class="chips"><b>Oculus Rift S</b><b>PlayStation VR</b><b>Google Expeditions</b></div>
+    <p>VR juga dimanfaatkan dalam pendidikan kedokteran dan layanan klinis, misalnya untuk latihan prosedur tanpa risiko pada pasien nyata.</p>
+    <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Pengalaman imersif dan aman untuk simulasi berisiko tinggi.</div><div class="con"><h4>⚠️ Tantangan</h4>Perangkat mahal dan dapat memicu <i>motion sickness</i>.</div></div>
+  </section>
+
+  <section class="topic" id="ar">
+    <h2><em>05</em>Pengertian Augmented Reality (AR)</h2>
+    <figure><img src="AR.jpeg" alt="Ilustrasi Augmented Reality" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi Augmented Reality</figcaption></figure>
+    <div class="intinya">📌 <b>Intinya:</b> Dunia nyata ditambah objek digital lewat layar ponsel atau kacamata pintar.</div>
+    <p>AR adalah representasi lingkungan fisik nyata, langsung maupun tidak langsung, yang ditingkatkan dengan informasi virtual buatan komputer. AR dikenal sebagai antarmuka interaktif yang mengubah layar laptop, <i>smartphone</i>, dan tablet menjadi antarmuka yang lebih intuitif untuk berinteraksi dengan dunia maya secara alami.</p>
+    <p>Walau banyak keuntungannya, AR masih menghadapi tantangan seperti kendala teknologi, pembatasan hukum, dan masalah etika.</p>
+    <h3>Contoh penerapan AR</h3>
+    <div class="chips"><b>🎮 Game</b><b>📲 Media Sosial</b><b>🏥 Dunia Medis</b><b>🔍 Google Lens</b><b>🎭 Filter TikTok</b></div>
+    <p>Di dunia medis, AR juga dipakai di dunia kesehatan untuk membantu visualisasi dan pembelajaran.</p>
+  </section>
+
+  <section class="topic" id="perbandingan">
+    <h2><em>06</em>Kekuatan AR Dibandingkan VR</h2>
+    <figure><img src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Perbedaan VR dan AR</figcaption></figure>
+    <h3>🔀 Geser: dari VR ke AR</h3>
+    <div class="cmp" style="--p:50%"><img src="AR.jpeg" alt="Augmented Reality"><img class="top" src="VR.jpeg" alt="Virtual Reality"><span class="l">VR</span><span class="r">AR</span></div>
+    <input type="range" id="rg" min="0" max="100" value="50" aria-label="Geser untuk membandingkan VR dan AR">
+    <p>Berikut perbandingan keunggulan AR dibanding VR.</p>
+    <div class="tw"><table>
+      <tr><th>Aspek Kekuatan</th><th>Keunggulan AR (Augmented Reality)</th><th>Perbandingan / Catatan terhadap VR</th></tr>
+      <tr><td><b>Pandangan &amp; Persepsi Dunia Nyata</b></td><td>Menampilkan elemen digital langsung di atas dunia nyata melalui lensa tembus pandang (<i>see-through</i>), sehingga objek asli terlihat jelas dan alami.</td><td>VR mengandalkan umpan balik kamera/sensor inframerah (<i>passthrough</i>) dengan tampilan beresolusi lebih rendah dan abu-abu (<i>grayscale</i>).</td></tr>
+      <tr><td><b>Kenyamanan Visual</b></td><td>Dinilai lebih nyaman karena pengguna tidak terisolasi dari lingkungan fisik sekitar.</td><td>VR berpotensi memicu kelelahan visual atau <i>motion sickness</i>/<i>cybersickness</i>.</td></tr>
+      <tr><td><b>Interaksi Gestur Alami &amp; Tanpa Kontroler</b></td><td>Memakai gestur tangan alami (<i>tap</i>, <i>grab</i>, <i>pinch</i>) tanpa kontroler khusus, sehingga terasa menyatu dengan ruang fisik.</td><td>VR memakai <i>handheld motion controllers</i> yang lebih presisi dan responsif, tetapi perlu adaptasi awal.</td></tr>
+      <tr><td><b>Pemahaman Visual &amp; Tugas Multi-Level</b></td><td>Membantu memvisualisasikan konsep kompleks dan tugas multi-level (misalnya anatomi gigi, desain sirkuit logika).</td><td>VR unggul untuk simulasi berisiko tinggi dan imersi penuh (bedah ortopedi, keselamatan konstruksi), sedangkan AR menonjol untuk visualisasi kontekstual.</td></tr>
+      <tr><td><b>Pembelajaran Mandiri &amp; Aksesibilitas</b></td><td>Mendukung pembelajaran mandiri yang fleksibel dan dapat diterapkan pada konteks dengan sumber daya terbatas.</td><td>VR sering terkendala biaya awal perangkat keras/lunak yang relatif tinggi.</td></tr>
+    </table></div>
+    <div class="cap">Tabel 1. Perbandingan kekuatan AR dan VR.</div>
+    <h3>Pertanyaan yang sering muncul</h3>
+    <details><summary>Apakah AR dan VR itu sama?</summary><p>Tidak. VR membawa pengguna ke dunia virtual sepenuhnya, sedangkan AR menambahkan objek virtual ke dunia nyata.</p></details>
+    <details><summary>Mana yang lebih mudah dipakai sehari-hari?</summary><p>AR, karena cukup memakai <i>smartphone</i> dan tidak memerlukan headset khusus.</p></details>
+    <details><summary>Apakah VR tidak punya kelebihan?</summary><p>Punya. VR unggul untuk simulasi berisiko tinggi dan imersi penuh.</p></details>
+  </section>
+
+  <section class="topic" id="video">
+    <h2><em>07</em>Video Penjelasan: VR &amp; AR</h2>
+    <div class="vid"><iframe src="https://www.youtube.com/embed/HRkhpjQ7IaE" title="VR dan AR, apa bedanya" loading="lazy" allowfullscreen></iframe></div>
+    <div class="cap">Sumber: Yusuf, C. (2020, 13 Agustus). <i>Virtual Reality (VR) dan Augmented Reality (AR), Apa sih Perbedaannya?? | VR Indonesia</i> [Video]. YouTube. <a href="https://www.youtube.com/watch?v=HRkhpjQ7IaE" target="_blank" rel="noopener">https://www.youtube.com/watch?v=HRkhpjQ7IaE</a></div>
+  </section>
+
+  <section class="topic" id="glosarium">
+    <h2><em>08</em>Kartu Istilah</h2>
+    <p>Klik sebuah kartu untuk melihat artinya, klik lagi untuk kembali.</p>
+    <div class="gl"><button class="gc" data-d="Alat yang menangkap data dari lingkungan, seperti suhu, gerak, atau cahaya.">Sensor</button><button class="gc" data-d="Layanan komputasi lewat internet: penyimpanan dan aplikasi berada di server penyedia, bukan di komputermu.">Cloud computing</button><button class="gc" data-d="Satu komputer yang ikut menyimpan salinan data di jaringan blockchain.">Node</button><button class="gc" data-d="Kode unik hasil olahan data. Kalau data berubah sedikit saja, hash-nya ikut berubah.">Hash</button><button class="gc" data-d="Kontrak digital yang berjalan otomatis saat syarat yang disepakati terpenuhi.">Smart contract</button><button class="gc" data-d="Perangkat di kepala dengan layar di depan mata untuk menampilkan dunia virtual.">Headset (HMD)</button><button class="gc" data-d="Fitur headset yang menampilkan dunia nyata lewat kamera.">Passthrough</button><button class="gc" data-d="Rasa mual atau pusing setelah memakai VR, mirip motion sickness.">Cybersickness</button></div>
+  </section>
+
+  <section class="topic" id="kuis">
+    <h2><em>09</em>Kuis Singkat</h2>
+    <div id="quiz"></div><div id="skor"></div>
+  </section>
+
+  <section class="topic ref" id="referensi">
+    <h2><em>10</em>Daftar Pustaka</h2>
+    <h3>Buku</h3>
+    <ol>
+      <!-- TODO: lengkapi penulis, tahun, dan penerbit dari halaman "Informasi buku" Google Books -->
+      <li><i>Augmented Reality (AR) dan Virtual Reality (VR)</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ</a></li>
+      <li><i>Buku Referensi Sistem Informasi Manajemen</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ</a></li>
+      <li><i>Cognitive Computing dan Prediksi AI dalam Analisis Digital</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ</a></li>
+      <li><i>Sistem Informasi Manajemen (Inovasi dan Implementasi Berbasis Teknologi Terkini)</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ</a></li>
+    </ol>
+    <h3>Jurnal</h3>
+    <ol>
+      <li>An, M., Fan, Q., Yu, H., &amp; Zhao, H. (2023). Blockchain technology research and application: A systematic literature review and future trends. <i>Journal of Data Science and Intelligent Systems, 4</i>(1), 1–12. <a href="https://doi.org/10.47852/bonviewJDSIS32021403" target="_blank" rel="noopener">https://doi.org/10.47852/bonviewJDSIS32021403</a></li>
+      <li>Choudhary, A. (2024). Internet of Things: A comprehensive overview, architectures, applications, simulation tools, challenges and future directions. <i>Discover Internet of Things, 4</i>(1), 31. <a href="https://doi.org/10.1007/S43926-024-00084-3" target="_blank" rel="noopener">https://doi.org/10.1007/S43926-024-00084-3</a></li>
+      <li>Dhar, E., Upadhyay, U., Huang, Y., Uddin, M., Manias, G., Kyriazis, D., Wajid, U., AlShawaf, H., &amp; Syed Abdul, S. (2023). A scoping review to assess the effects of virtual reality in medical education and clinical care. <i>Digital Health, 9</i>. <a href="https://doi.org/10.1177/20552076231158022" target="_blank" rel="noopener">https://doi.org/10.1177/20552076231158022</a></li>
+      <li>Koumpouros, Y. (2024). Revealing the true potential and prospects of augmented reality in education. <i>Smart Learning Environments, 11</i>(1), 2. <a href="https://doi.org/10.1186/S40561-023-00288-0" target="_blank" rel="noopener">https://doi.org/10.1186/S40561-023-00288-0</a></li>
+      <li>Kyaw, N., Gu, M., Croft, E., &amp; Cosgun, A. (2023). Comparing usability of augmented reality and virtual reality for creating virtual bounding boxes of real objects. <i>Applied Sciences, 13</i>(21), 11693. <a href="https://doi.org/10.3390/APP132111693" target="_blank" rel="noopener">https://doi.org/10.3390/APP132111693</a></li>
+      <li>Li, B., &amp; Kumar, S. (2022). Managing Software-as-a-Service: Pricing and operations. <i>Production and Operations Management, 31</i>(6), 2588–2608. <a href="https://doi.org/10.1111/POMS.13729" target="_blank" rel="noopener">https://doi.org/10.1111/POMS.13729</a></li>
+      <li>Marougkas, A., Troussas, C., Krouska, A., &amp; Sgouropoulou, C. (2023). How personalized and effective is immersive virtual reality in education? A systematic literature review for the last decade. <i>Multimedia Tools and Applications, 83</i>(6), 18185–18233. <a href="https://doi.org/10.1007/S11042-023-15986-7" target="_blank" rel="noopener">https://doi.org/10.1007/S11042-023-15986-7</a></li>
+      <li>Rahman, S. M. M., Yii, K. J., Masli, E. K., &amp; Voon, M. L. (2024). The blockchain in the banking industry: A systematic review and bibliometric analysis. <i>Cogent Business &amp; Management, 11</i>(1). <a href="https://doi.org/10.1080/23311975.2024.2407681" target="_blank" rel="noopener">https://doi.org/10.1080/23311975.2024.2407681</a></li>
+      <li>Randhawa, R., &amp; Verma, M. (2023). A comprehensive review on recent advancements in the field of Internet of Things, its challenges and future scope. <i>Optoelectronics, Instrumentation and Data Processing, 59</i>(1), 137–147. <a href="https://doi.org/10.3103/S8756699023010156" target="_blank" rel="noopener">https://doi.org/10.3103/S8756699023010156</a></li>
+      <li>Rani, P., Lamba, R., Ghantasala, G. Sp., Sachdeva, R. K., Sharma, R. R., Sungheetha, A., &amp; Bathla, P. (2025). A review of augmented reality in healthcare: Innovations and challenges. <i>Lecture Notes in Networks and Systems, 1325</i>, 427–436. <a href="https://doi.org/10.1007/978-981-96-4071-3_35" target="_blank" rel="noopener">https://doi.org/10.1007/978-981-96-4071-3_35</a></li>
+      <!-- TODO: lengkapi penulis, tahun, nama jurnal, volume artikel UPR ini -->
+      <li>Efektivitas augmented reality dan virtual reality pada pendidikan kejuruan: Systematic literature review. (n.d.). <a href="https://ejournal.upr.ac.id/index.php/JPTM/article/view/20666/8285" target="_blank" rel="noopener">https://ejournal.upr.ac.id/index.php/JPTM/article/view/20666/8285</a></li>
+      <!-- TODO: tambahkan nama jurnal dan tautan untuk artikel Zaki dkk. -->
+      <li>Zaki, A., Damanik, A. P., Syahnur, E. A., Yahya, H., Naufal, M., Hibrizi, F., &amp; Khalis Nugraha, R. (2023). Implementasi cloud computing berbasis Software as a Service (SaaS) menggunakan OwnCloud untuk pengolahan data mahasiswa Sistem Informasi UINSU, 1(3).</li>
+    </ol>
+  </section>
+
+  <section class="topic" id="saran">
+    <h2><em>11</em>Kritik &amp; Saran</h2>
+    <p>Ada masukan untuk blog ini? Kirim lewat form di bawah, ya, kawan!</p>
+    <!-- Ganti GANTI_ID dengan ID form dari formspree.io (gratis): daftar → New Form → salin ID -->
+    <form action="https://formspree.io/f/GANTI_ID" method="POST">
+      <input type="text" name="nama" placeholder="Nama" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <select name="jenis"><option>Saran</option><option>Kritik</option></select>
+      <textarea name="pesan" rows="5" placeholder="Tulis pesanmu di sini..." required></textarea>
+      <button class="send" type="submit">Kirim Pesan ✉️</button>
+    </form>
+  </section>
+</main>
+
+<footer>© 2026 Rahmah Aulia Ramadhani &bull; Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara</footer>
+<div id="lb"><img alt=""></div>
+<button id="top" onclick="scrollTo({top:0})" aria-label="Kembali ke atas">↑</button>
+
+<script>
+const Q=[["Teknologi yang menambahkan objek virtual ke dunia nyata adalah…",["VR","AR","Blockchain"],1],
+["Model layanan aplikasi lewat internet tanpa instal dan tanpa server sendiri disebut…",["SaaS","IoT","HMD"],0],
+["Salah satu contoh blockchain publik adalah…",["Corda","Dragonchain","Bitcoin"],2],
+["Benda sehari-hari yang terhubung internet dan bertukar data disebut…",["IoT","VR","SaaS"],0]];
+let s=0,n=0;const qz=document.getElementById('quiz');
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='q';d.innerHTML='<b>'+(i+1)+'. '+q[0]+'</b>';
+q[1].forEach((o,j)=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{
+if(d.dataset.done)return;d.dataset.done=1;n++;
+if(j===q[2]){b.classList.add('ok');s++}else{b.classList.add('no');d.querySelectorAll('button')[q[2]].classList.add('ok')}
+if(n===Q.length)document.getElementById('skor').textContent='Skor kamu: '+s+' / '+Q.length+(s===Q.length?' 🎉 Sempurna!':' 👍 Semangat!')};d.appendChild(b)});qz.appendChild(d)});
+const bar=document.getElementById('bar'),btnTop=document.getElementById('top');
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';btnTop.style.display=h.scrollTop>400?'block':'none'});
+const lb=document.getElementById('lb');
+document.querySelectorAll('figure img').forEach(i=>i.onclick=()=>{lb.firstChild.src=i.src;lb.style.display='flex'});
+lb.onclick=()=>lb.style.display='none';
+
+const W=['Internet of Things','Software as a Service','Blockchain','Virtual Reality','Augmented Reality'];let wi=0,ci=0,del=0;const tp=document.getElementById('tp');
+(function ty(){const w=W[wi];tp.textContent=w.slice(0,ci);if(!del&&ci<w.length)ci++;else if(!del){del=1;return setTimeout(ty,1400)}else if(ci>0)ci--;else{del=0;wi=(wi+1)%W.length}setTimeout(ty,del?40:90)})();
+const dm=document.getElementById('dm');
+function setDM(on){document.body.classList.toggle('dark',on);dm.textContent=on?'☀️ Mode':'🌙 Mode';try{localStorage.setItem('dm',on?1:0)}catch(e){}}
+dm.onclick=e=>{e.preventDefault();setDM(!document.body.classList.contains('dark'))};
+try{if(localStorage.getItem('dm')=='1')setDM(true)}catch(e){}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.06});
+document.querySelectorAll('.card,.topic').forEach(e=>{e.classList.add('rv');io.observe(e)});
+const rg=document.getElementById('rg');rg.oninput=()=>rg.previousElementSibling.style.setProperty('--p',rg.value+'%');
+document.querySelectorAll('.gc').forEach(b=>{b.dataset.t=b.textContent;b.onclick=()=>{const on=b.classList.toggle('on');b.textContent=on?b.dataset.d:b.dataset.t}});
+const H=t=>{let h=5381;for(const c of t)h=((h<<5)+h+c.charCodeAt(0))>>>0;return h.toString(16).padStart(8,'0')};
+const D=['Rahmah kirim 10 ke Aisyah','Aisyah kirim 4 ke Budi','Budi kirim 2 ke Citra'];let cur=[...D];
+const chain=a=>{let p='00000000';return a.map(d=>{const h=H(p+d);p=h;return h})};const OR=chain(D);
+const bcs=document.getElementById('bcs');
+const els=cur.map((d,i)=>{const e=document.createElement('div');e.className='blk';e.innerHTML='<b>Blok '+(i+1)+'</b><textarea rows="2"></textarea><code class="p"></code><code class="h"></code><div class="st"></div>';const t=e.querySelector('textarea');t.value=d;t.oninput=()=>{cur[i]=t.value;upd()};bcs.appendChild(e);return e});
+function upd(){const c=chain(cur);els.forEach((e,i)=>{const ok=c[i]===OR[i];e.className='blk'+(ok?'':' bad');e.querySelector('.p').textContent='Hash sebelumnya: '+(i?c[i-1]:'00000000');e.querySelector('.h').textContent='Hash blok ini: '+c[i];e.querySelector('.st').textContent=ok?'✅ Valid':'❌ Rusak: data atau blok sebelumnya berubah'})}
+upd();document.getElementById('bcr').onclick=()=>{cur=[...D];els.forEach((e,i)=>e.querySelector('textarea').value=D[i]);upd()};
+</script>
+</body>
+</html>
