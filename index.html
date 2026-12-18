@@ -4,11 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eksplorasi Teknologi Modern: IoT, SaaS, Blockchain, VR & AR | Rahmah Aulia Ramadhani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--b:#1a3c6e;--b2:#2f6fd0;--bg:#f4f7fc;--tx:#1f2937;--mu:#6b7280;--w:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.75;font-size:17px}
+body{font-family:'Nunito','Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.75;font-size:17px}
 a{color:var(--b2)}
 #bar{position:fixed;top:0;left:0;height:4px;width:0;background:#f59e0b;z-index:99}
 nav{position:sticky;top:0;background:var(--b);z-index:50;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:10px}
@@ -82,9 +84,21 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
 .cmp{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:8px 0}.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cmp .top{clip-path:inset(0 calc(100% - var(--p)) 0 0)}.cmp span{position:absolute;top:10px;background:rgba(0,0,0,.65);color:#fff;padding:2px 12px;border-radius:12px;font-weight:700;font-size:14px}.cmp .l{left:10px}.cmp .r{right:10px}
 .gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.gc{min-height:96px;border:0;border-radius:14px;padding:14px;background:linear-gradient(135deg,var(--b2),var(--b));color:#fff;font:600 16px 'Segoe UI',Arial,sans-serif;cursor:pointer;transition:.2s}
+.gc{min-height:96px;border:0;border-radius:14px;padding:14px;background:linear-gradient(135deg,var(--b2),var(--b));color:#fff;font-weight:600;font-size:16px;cursor:pointer;transition:.2s}
 .gc.on{background:#fff8e1;color:#1f2937;font-weight:400;font-size:14px;outline:2px solid #f59e0b}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+h1,h2,h3,nav a,.card h3,.topic h2 em,summary,th,.send,.gc{font-family:'Poppins','Segoe UI',Arial,sans-serif}
+.pill{border:1px solid #cbd5e1;background:#fff;border-radius:20px;padding:6px 14px;cursor:pointer;font-size:14px;color:inherit}.pill.on{background:var(--b2);color:#fff;border-color:var(--b2)}
+body.dark .pill{background:#1d2b44;color:#e5e7eb;border-color:#2c3c5a}body.dark .pill.on{background:var(--b2);color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.vrs{position:relative;height:260px;border-radius:12px;overflow:hidden;cursor:grab;user-select:none;touch-action:pan-y;border:2px solid #1a3c6e}
+.vrs .w{position:absolute;top:0;left:0;height:100%;width:300%}.vrs .w span{position:absolute;font-size:56px;transform:translate(-50%,-50%);pointer-events:none}
+.vrs .hud{position:absolute;bottom:8px;left:0;right:0;text-align:center;color:#fff;font-size:13px;text-shadow:0 1px 3px #000;pointer-events:none}
+.room{position:relative;height:260px;border-radius:12px;overflow:hidden;cursor:crosshair;border:2px solid #1a3c6e;background:linear-gradient(180deg,#e8dcc8 0 62%,#b98f5e 62% 100%);user-select:none}
+.room .rw{position:absolute;font-size:46px;transform:translate(-50%,-50%);pointer-events:none}
+.room .tag{position:absolute;top:8px;left:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:2px 10px;border-radius:12px;pointer-events:none}
+.va{position:absolute;font-size:48px;transform:translate(-50%,-50%);outline:2px dashed #2f6fd0;border-radius:10px;background:rgba(47,111,208,.12);padding:0 4px;animation:pop .3s}
+.room.off .va{display:none}@keyframes pop{from{transform:translate(-50%,-50%) scale(.3);opacity:0}}
 @media(max-width:640px){.two{grid-template-columns:1fr}section.topic{padding:22px 18px}}
 </style>
 </head>
@@ -116,7 +130,7 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
 
   <section class="topic" id="iot">
     <h2><em>01</em>Pengertian Internet of Things (IoT)</h2>
-    <figure><img src="IOT.jpeg" alt="Penerapan Internet of Things" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Penerapan Internet of Things</figcaption></figure>
+    <figure><img src="IOT.jpeg" alt="Penerapan Internet of Things" loading="lazy"><figcaption>Penerapan Internet of Things</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Benda sehari-hari + sensor + internet = bisa saling bertukar data dan dikendalikan dari jauh.</div>
     <p>Internet of Things (IoT) adalah jaringan objek fisik (“things”) yang dilengkapi sensor, aktuator, RFID, perangkat lunak, penyimpanan, dan tautan komunikasi untuk mengumpulkan data, menganalisisnya, serta memantau dan mengendalikan lingkungan yang ditargetkan. IoT menghubungkan jaringan informasi dengan objek dan lokasi nyata untuk memenuhi kebutuhan di masa mendatang.</p>
     <h3>Cara kerja singkat</h3>
@@ -137,7 +151,7 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
 
   <section class="topic" id="saas">
     <h2><em>02</em>Pengertian Software as a Service (SaaS)</h2>
-    <figure><img src="sas.jpeg" alt="Ilustrasi layanan SaaS" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi layanan SaaS</figcaption></figure>
+    <figure><img src="sas.jpeg" alt="Ilustrasi layanan SaaS" loading="lazy"><figcaption>Ilustrasi layanan SaaS</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Aplikasi tinggal dipakai lewat internet: bayar langganan, tanpa instal, tanpa server sendiri.</div>
     <p>SaaS adalah layanan berbasis cloud yang memungkinkan pelanggan mengakses perangkat lunak yang disediakan oleh <i>cloud provider</i>. Siapa saja dapat memanfaatkannya tanpa membangun server atau infrastruktur baru. Perangkat lunak disimpan di pusat data dan dikelola penyedia SaaS, sehingga pengguna hanya memerlukan koneksi jaringan untuk menikmati layanan melalui internet atau jaringan nirkabel.</p>
     <p>Aplikasi SaaS tumbuh pesat dalam sepuluh tahun terakhir karena menghapus rintangan menjangkau pengguna, memungkinkan interaksi langsung, dan semakin terintegrasi dalam aktivitas bisnis maupun kehidupan sehari-hari melalui analisis bisnis dan penawaran harga yang kreatif.</p>
@@ -150,7 +164,7 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
 
   <section class="topic" id="blockchain">
     <h2><em>03</em>Pengertian Blockchain</h2>
-    <figure><img src="BC.jpeg" alt="Ilustrasi teknologi blockchain" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi teknologi blockchain</figcaption></figure>
+    <figure><img src="BC.jpeg" alt="Ilustrasi teknologi blockchain" loading="lazy"><figcaption>Ilustrasi teknologi blockchain</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Buku catatan digital yang salinannya dipegang banyak komputer, sehingga sangat sulit dipalsukan.</div>
     <p>Blockchain adalah inovasi pencatatan digital yang tersebar: transaksi disimpan secara permanen dan jelas di berbagai <i>node</i>, sehingga dapat dipastikan keakuratannya tanpa memerlukan pihak berwenang sentral. Teknologi ini dianggap sebagai katalis perubahan global dan dimanfaatkan institusi keuangan untuk meningkatkan inisiatif digitalisasi mereka.</p>
     <h3>Gambaran sederhana</h3>
@@ -169,7 +183,7 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
 
   <section class="topic" id="vr">
     <h2><em>04</em>Pengertian Virtual Reality (VR)</h2>
-    <figure><img src="VR.jpeg" alt="Ilustrasi Virtual Reality" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi Virtual Reality</figcaption></figure>
+    <figure><img src="VR.jpeg" alt="Ilustrasi Virtual Reality" loading="lazy"><figcaption>Ilustrasi Virtual Reality</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Pindah sepenuhnya ke dunia virtual lewat headset.</div>
     <p><b>Virtual Reality (VR)</b> adalah teknologi yang menciptakan lingkungan tiga dimensi buatan komputer sehingga pengguna merasa seakan-akan berada di dalamnya. VR kini menawarkan potensi besar karena telah mengatasi tantangan teknis yang sebelumnya menghalangi penerimaan luas di kalangan peneliti dan pengguna.</p>
     <h3>Tiga jenis VR</h3>
@@ -182,22 +196,34 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
     <div class="chips"><b>Oculus Rift S</b><b>PlayStation VR</b><b>Google Expeditions</b></div>
     <p>VR juga dimanfaatkan dalam pendidikan kedokteran dan layanan klinis, misalnya untuk latihan prosedur tanpa risiko pada pasien nyata.</p>
     <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Pengalaman imersif dan aman untuk simulasi berisiko tinggi.</div><div class="con"><h4>⚠️ Tantangan</h4>Perangkat mahal dan dapat memicu <i>motion sickness</i>.</div></div>
+      <h3>🧪 Coba sendiri: tur dunia virtual (VR)</h3>
+    <p>Pilih sebuah dunia, lalu <b>seret atau geser</b> pemandangannya ke kiri dan kanan seolah-olah kamu menengok di dalam headset VR.</p>
+    <div class="tabs" id="vrtabs"><button class="pill" data-k="angkasa">🚀 Luar Angkasa</button><button class="pill" data-k="laut">🌊 Dasar Laut</button><button class="pill" data-k="museum">🏛️ Museum</button></div>
+    <div class="vrs" id="vrs"><div class="w" id="vrw"></div><div class="hud">👀 Seret untuk menengok kiri–kanan</div></div>
+    <div class="tabs"><button class="pill" id="vrl">◀ Tengok kiri</button><button class="pill" id="vrr">Tengok kanan ▶</button></div>
+    <div class="cap" id="vrt"></div>
   </section>
 
   <section class="topic" id="ar">
     <h2><em>05</em>Pengertian Augmented Reality (AR)</h2>
-    <figure><img src="AR.jpeg" alt="Ilustrasi Augmented Reality" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Ilustrasi Augmented Reality</figcaption></figure>
+    <figure><img src="AR.jpeg" alt="Ilustrasi Augmented Reality" loading="lazy"><figcaption>Ilustrasi Augmented Reality</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Dunia nyata ditambah objek digital lewat layar ponsel atau kacamata pintar.</div>
     <p>AR adalah representasi lingkungan fisik nyata, langsung maupun tidak langsung, yang ditingkatkan dengan informasi virtual buatan komputer. AR dikenal sebagai antarmuka interaktif yang mengubah layar laptop, <i>smartphone</i>, dan tablet menjadi antarmuka yang lebih intuitif untuk berinteraksi dengan dunia maya secara alami.</p>
     <p>Walau banyak keuntungannya, AR masih menghadapi tantangan seperti kendala teknologi, pembatasan hukum, dan masalah etika.</p>
     <h3>Contoh penerapan AR</h3>
     <div class="chips"><b>🎮 Game</b><b>📲 Media Sosial</b><b>🏥 Dunia Medis</b><b>🔍 Google Lens</b><b>🎭 Filter TikTok</b></div>
-    <p>Di dunia medis, AR juga dipakai di dunia kesehatan untuk membantu visualisasi dan pembelajaran.</p>
+    <p>Di dunia medis, AR dipakai untuk membantu visualisasi dan pembelajaran.</p>
+      <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Mudah diakses lewat <i>smartphone</i>, pengguna tetap terhubung dengan dunia nyata, dan membuat belajar maupun berbelanja jadi lebih interaktif.</div><div class="con"><h4>⚠️ Tantangan</h4>Kendala teknologi, pembatasan hukum, dan masalah etika, serta kebutuhan perangkat yang mendukung.</div></div>
+      <h3>🧪 Coba sendiri: dekorasi ruangan dengan AR</h3>
+    <p>Pilih objek virtual, lalu <b>klik di dalam ruangan</b> untuk menaruhnya, seperti fitur penata furnitur AR di ponsel. Perhatikan bahwa ruangan nyata tetap terlihat, sedangkan objek virtual hanya ditambahkan di atasnya. Bandingkan dengan simulasi VR di atas, yang mengganti seluruh pandanganmu.</p>
+    <div class="tabs" id="artabs"><button class="pill on" data-o="🛋️">🛋️ Sofa</button><button class="pill" data-o="🪴">🪴 Tanaman</button><button class="pill" data-o="💡">💡 Lampu</button><button class="pill" data-o="🖼️">🖼️ Lukisan</button></div>
+    <div class="room" id="room"><span class="tag">Ruangan nyata</span><span class="rw" style="left:15%;top:30%">🪟</span><span class="rw" style="left:88%;top:42%">🚪</span><span class="rw" style="left:50%;top:80%">🧺</span></div>
+    <div class="tabs"><button class="pill" id="arx">AR: ON</button><button class="pill" id="arr">Hapus semua</button><span class="cap" id="arc" style="align-self:center">Objek virtual: 0</span></div>
   </section>
 
   <section class="topic" id="perbandingan">
     <h2><em>06</em>Kekuatan AR Dibandingkan VR</h2>
-    <figure><img src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy"><figcaption>Klik gambar untuk memperbesar • Perbedaan VR dan AR</figcaption></figure>
+    <figure><img src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy"><figcaption>Perbedaan VR dan AR</figcaption></figure>
     <h3>🔀 Geser: dari VR ke AR</h3>
     <div class="cmp" style="--p:50%"><img src="AR.jpeg" alt="Augmented Reality"><img class="top" src="VR.jpeg" alt="Virtual Reality"><span class="l">VR</span><span class="r">AR</span></div>
     <input type="range" id="rg" min="0" max="100" value="50" aria-label="Geser untuk membandingkan VR dan AR">
@@ -227,6 +253,7 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
     <h2><em>08</em>Kartu Istilah</h2>
     <p>Klik sebuah kartu untuk melihat artinya, klik lagi untuk kembali.</p>
     <div class="gl"><button class="gc" data-d="Alat yang menangkap data dari lingkungan, seperti suhu, gerak, atau cahaya.">Sensor</button><button class="gc" data-d="Layanan komputasi lewat internet: penyimpanan dan aplikasi berada di server penyedia, bukan di komputermu.">Cloud computing</button><button class="gc" data-d="Satu komputer yang ikut menyimpan salinan data di jaringan blockchain.">Node</button><button class="gc" data-d="Kode unik hasil olahan data. Kalau data berubah sedikit saja, hash-nya ikut berubah.">Hash</button><button class="gc" data-d="Kontrak digital yang berjalan otomatis saat syarat yang disepakati terpenuhi.">Smart contract</button><button class="gc" data-d="Perangkat di kepala dengan layar di depan mata untuk menampilkan dunia virtual.">Headset (HMD)</button><button class="gc" data-d="Fitur headset yang menampilkan dunia nyata lewat kamera.">Passthrough</button><button class="gc" data-d="Rasa mual atau pusing setelah memakai VR, mirip motion sickness.">Cybersickness</button></div>
+    <div class="cap">Rujukan tambahan untuk istilah blockchain, hash, dan smart contract: Dong dkk. (2023) dan Mollajafari &amp; Bechkoum (2023). Lihat Daftar Pustaka.</div>
   </section>
 
   <section class="topic" id="kuis">
@@ -239,25 +266,26 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
     <h3>Buku</h3>
     <ol>
       <!-- TODO: lengkapi penulis, tahun, dan penerbit dari halaman "Informasi buku" Google Books -->
-      <li><i>Augmented Reality (AR) dan Virtual Reality (VR)</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ</a></li>
-      <li><i>Buku Referensi Sistem Informasi Manajemen</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ</a></li>
-      <li><i>Cognitive Computing dan Prediksi AI dalam Analisis Digital</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ</a></li>
-      <li><i>Sistem Informasi Manajemen (Inovasi dan Implementasi Berbasis Teknologi Terkini)</i>. (n.d.). Google Books. <a href="https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ</a></li>
+      <li><i>Augmented Reality (AR) dan Virtual Reality (VR)</i>. (2026). Google Books. <a href="https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ</a></li>
+      <li><i>Buku Referensi Sistem Informasi Manajemen</i>. (2025). Google Books. <a href="https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ</a></li>
+      <li><i>Cognitive Computing dan Prediksi AI dalam Analisis Digital</i>. (2025). Google Books. <a href="https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ</a></li>
+      <li><i>Sistem Informasi Manajemen (Inovasi dan Implementasi Berbasis Teknologi Terkini)</i>. (2025). Google Books. <a href="https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ</a></li>
     </ol>
     <h3>Jurnal</h3>
     <ol>
       <li>An, M., Fan, Q., Yu, H., &amp; Zhao, H. (2023). Blockchain technology research and application: A systematic literature review and future trends. <i>Journal of Data Science and Intelligent Systems, 4</i>(1), 1–12. <a href="https://doi.org/10.47852/bonviewJDSIS32021403" target="_blank" rel="noopener">https://doi.org/10.47852/bonviewJDSIS32021403</a></li>
+      <li>Arafat, M. Y., Elmunsyah, H., &amp; Parhusip, B. R. (2026). Efektivitas augmented reality dan virtual reality pada pendidikan kejuruan: Systematic literature review. <i>JPTM, 7</i>(2). <a href="https://doi.org/10.37304/jptm.v7i2.20666" target="_blank" rel="noopener">https://doi.org/10.37304/jptm.v7i2.20666</a> <!-- tulis nama lengkap jurnal JPTM sesuai halaman artikelnya --></li>
       <li>Choudhary, A. (2024). Internet of Things: A comprehensive overview, architectures, applications, simulation tools, challenges and future directions. <i>Discover Internet of Things, 4</i>(1), 31. <a href="https://doi.org/10.1007/S43926-024-00084-3" target="_blank" rel="noopener">https://doi.org/10.1007/S43926-024-00084-3</a></li>
       <li>Dhar, E., Upadhyay, U., Huang, Y., Uddin, M., Manias, G., Kyriazis, D., Wajid, U., AlShawaf, H., &amp; Syed Abdul, S. (2023). A scoping review to assess the effects of virtual reality in medical education and clinical care. <i>Digital Health, 9</i>. <a href="https://doi.org/10.1177/20552076231158022" target="_blank" rel="noopener">https://doi.org/10.1177/20552076231158022</a></li>
+      <li>Dong, S., Abbas, K., Li, M., &amp; Kamruzzaman, J. (2023). Blockchain technology and application: An overview. <i>PeerJ Computer Science, 9</i>, e1705. <a href="https://doi.org/10.7717/peerj-cs.1705" target="_blank" rel="noopener">https://doi.org/10.7717/peerj-cs.1705</a></li>
       <li>Koumpouros, Y. (2024). Revealing the true potential and prospects of augmented reality in education. <i>Smart Learning Environments, 11</i>(1), 2. <a href="https://doi.org/10.1186/S40561-023-00288-0" target="_blank" rel="noopener">https://doi.org/10.1186/S40561-023-00288-0</a></li>
       <li>Kyaw, N., Gu, M., Croft, E., &amp; Cosgun, A. (2023). Comparing usability of augmented reality and virtual reality for creating virtual bounding boxes of real objects. <i>Applied Sciences, 13</i>(21), 11693. <a href="https://doi.org/10.3390/APP132111693" target="_blank" rel="noopener">https://doi.org/10.3390/APP132111693</a></li>
       <li>Li, B., &amp; Kumar, S. (2022). Managing Software-as-a-Service: Pricing and operations. <i>Production and Operations Management, 31</i>(6), 2588–2608. <a href="https://doi.org/10.1111/POMS.13729" target="_blank" rel="noopener">https://doi.org/10.1111/POMS.13729</a></li>
       <li>Marougkas, A., Troussas, C., Krouska, A., &amp; Sgouropoulou, C. (2023). How personalized and effective is immersive virtual reality in education? A systematic literature review for the last decade. <i>Multimedia Tools and Applications, 83</i>(6), 18185–18233. <a href="https://doi.org/10.1007/S11042-023-15986-7" target="_blank" rel="noopener">https://doi.org/10.1007/S11042-023-15986-7</a></li>
+      <li>Mollajafari, S., &amp; Bechkoum, K. (2023). Blockchain technology and related security risks: Towards a seven-layer perspective and taxonomy. <i>Sustainability, 15</i>(18), 13401. <a href="https://doi.org/10.3390/su151813401" target="_blank" rel="noopener">https://doi.org/10.3390/su151813401</a></li>
       <li>Rahman, S. M. M., Yii, K. J., Masli, E. K., &amp; Voon, M. L. (2024). The blockchain in the banking industry: A systematic review and bibliometric analysis. <i>Cogent Business &amp; Management, 11</i>(1). <a href="https://doi.org/10.1080/23311975.2024.2407681" target="_blank" rel="noopener">https://doi.org/10.1080/23311975.2024.2407681</a></li>
       <li>Randhawa, R., &amp; Verma, M. (2023). A comprehensive review on recent advancements in the field of Internet of Things, its challenges and future scope. <i>Optoelectronics, Instrumentation and Data Processing, 59</i>(1), 137–147. <a href="https://doi.org/10.3103/S8756699023010156" target="_blank" rel="noopener">https://doi.org/10.3103/S8756699023010156</a></li>
       <li>Rani, P., Lamba, R., Ghantasala, G. Sp., Sachdeva, R. K., Sharma, R. R., Sungheetha, A., &amp; Bathla, P. (2025). A review of augmented reality in healthcare: Innovations and challenges. <i>Lecture Notes in Networks and Systems, 1325</i>, 427–436. <a href="https://doi.org/10.1007/978-981-96-4071-3_35" target="_blank" rel="noopener">https://doi.org/10.1007/978-981-96-4071-3_35</a></li>
-      <!-- TODO: lengkapi penulis, tahun, nama jurnal, volume artikel UPR ini -->
-      <li>Efektivitas augmented reality dan virtual reality pada pendidikan kejuruan: Systematic literature review. (n.d.). <a href="https://ejournal.upr.ac.id/index.php/JPTM/article/view/20666/8285" target="_blank" rel="noopener">https://ejournal.upr.ac.id/index.php/JPTM/article/view/20666/8285</a></li>
       <!-- TODO: tambahkan nama jurnal dan tautan untuk artikel Zaki dkk. -->
       <li>Zaki, A., Damanik, A. P., Syahnur, E. A., Yahya, H., Naufal, M., Hibrizi, F., &amp; Khalis Nugraha, R. (2023). Implementasi cloud computing berbasis Software as a Service (SaaS) menggunakan OwnCloud untuk pengolahan data mahasiswa Sistem Informasi UINSU, 1(3).</li>
     </ol>
@@ -266,8 +294,7 @@ body.dark .pro{background:#12301f}body.dark .con{background:#3a1717}body.dark .f
   <section class="topic" id="saran">
     <h2><em>11</em>Kritik &amp; Saran</h2>
     <p>Ada masukan untuk blog ini? Kirim lewat form di bawah, ya, kawan!</p>
-    <!-- Ganti GANTI_ID dengan ID form dari formspree.io (gratis): daftar → New Form → salin ID -->
-    <form action="https://formspree.io/f/GANTI_ID" method="POST">
+    <form action="https://formspree.io/f/myejdwwp" method="POST">
       <input type="text" name="nama" placeholder="Nama" required>
       <input type="email" name="email" placeholder="Email" required>
       <select name="jenis"><option>Saran</option><option>Kritik</option></select>
@@ -315,6 +342,27 @@ const bcs=document.getElementById('bcs');
 const els=cur.map((d,i)=>{const e=document.createElement('div');e.className='blk';e.innerHTML='<b>Blok '+(i+1)+'</b><textarea rows="2"></textarea><code class="p"></code><code class="h"></code><div class="st"></div>';const t=e.querySelector('textarea');t.value=d;t.oninput=()=>{cur[i]=t.value;upd()};bcs.appendChild(e);return e});
 function upd(){const c=chain(cur);els.forEach((e,i)=>{const ok=c[i]===OR[i];e.className='blk'+(ok?'':' bad');e.querySelector('.p').textContent='Hash sebelumnya: '+(i?c[i-1]:'00000000');e.querySelector('.h').textContent='Hash blok ini: '+c[i];e.querySelector('.st').textContent=ok?'✅ Valid':'❌ Rusak: data atau blok sebelumnya berubah'})}
 upd();document.getElementById('bcr').onclick=()=>{cur=[...D];els.forEach((e,i)=>e.querySelector('textarea').value=D[i]);upd()};
+
+const SC={
+angkasa:{bg:'radial-gradient(circle at 30% 40%,#2a2f6b,transparent 40%),linear-gradient(90deg,#070a1f,#161a4a,#070a1f)',t:'Di VR, seluruh pandanganmu diganti oleh dunia virtual. Di sini kamu "melayang" di antara planet dan satelit.',o:[['🪐',15,30],['🌕',40,20],['🚀',60,60],['⭐',80,25],['☄️',92,55],['🛰️',30,70],['✨',50,40],['🌍',75,72]]},
+laut:{bg:'linear-gradient(180deg,#1b87c9,#053a66)',t:'Menyelam tanpa basah: VR bisa membawamu ke tempat yang sulit atau berbahaya dijangkau.',o:[['🐠',12,40],['🐙',28,68],['🐢',45,30],['🐋',62,45],['🪸',78,82],['🦈',90,35],['🐟',35,52]]},
+museum:{bg:'linear-gradient(180deg,#e0d0ae,#8a7350)',t:'Tur museum virtual memungkinkan siapa saja "berkunjung" tanpa harus datang langsung.',o:[['🗿',15,62],['🖼️',32,35],['🏺',48,66],['🦖',66,56],['🖼️',82,35],['👑',93,66]]}};
+const vs=document.getElementById('vrs'),vw=document.getElementById('vrw'),vt=document.getElementById('vrt');let vx=0,dg=null;
+function vset(x){vx=Math.max(-vs.clientWidth*2,Math.min(0,x));vw.style.transform='translateX('+vx+'px)'}
+function scene(k){const c=SC[k];vw.style.background=c.bg;vw.innerHTML=c.o.map(o=>'<span style="left:'+o[1]+'%;top:'+o[2]+'%">'+o[0]+'</span>').join('');vt.textContent=c.t;vset(-vs.clientWidth*.9);document.querySelectorAll('#vrtabs .pill').forEach(b=>b.classList.toggle('on',b.dataset.k===k))}
+document.querySelectorAll('#vrtabs .pill').forEach(b=>b.onclick=()=>scene(b.dataset.k));
+vs.onpointerdown=e=>{dg=e.clientX-vx;try{vs.setPointerCapture(e.pointerId)}catch(x){}vs.style.cursor='grabbing'};
+vs.onpointermove=e=>{if(dg!==null)vset(e.clientX-dg)};
+vs.onpointerup=vs.onpointercancel=()=>{dg=null;vs.style.cursor='grab'};
+document.getElementById('vrl').onclick=()=>vset(vx+vs.clientWidth*.35);
+document.getElementById('vrr').onclick=()=>vset(vx-vs.clientWidth*.35);
+scene('angkasa');
+let cob='🛋️';const rm=document.getElementById('room'),rc=document.getElementById('arc'),arx=document.getElementById('arx');
+function cnt(){rc.textContent='Objek virtual: '+rm.querySelectorAll('.va').length}
+document.querySelectorAll('#artabs .pill').forEach(b=>b.onclick=()=>{cob=b.dataset.o;document.querySelectorAll('#artabs .pill').forEach(x=>x.classList.toggle('on',x===b))});
+rm.onclick=e=>{const r=rm.getBoundingClientRect(),n=document.createElement('span');n.className='va';n.textContent=cob;n.style.left=((e.clientX-r.left)/r.width*100)+'%';n.style.top=((e.clientY-r.top)/r.height*100)+'%';rm.appendChild(n);cnt()};
+arx.onclick=()=>{const off=rm.classList.toggle('off');arx.textContent=off?'AR: OFF':'AR: ON'};
+document.getElementById('arr').onclick=()=>{rm.querySelectorAll('.va').forEach(e=>e.remove());cnt()};
 </script>
 </body>
 </html>
