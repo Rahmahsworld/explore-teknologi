@@ -109,53 +109,96 @@ body.dark .pill{background:#1d2b44;color:#e5e7eb;border-color:#2c3c5a}body.dark 
 body.dark .flow span{background:#1d2b44;color:#cfe0ff}body.dark .flow span.on{background:#f59e0b;color:#1f2937}
 body.dark .acts div{background:#1d2b44;color:#9aa8bd}body.dark .acts div.on{background:#12301f;color:#bbf7d0}body.dark .bar{background:#2c3c5a}
 @media(max-width:640px){.two{grid-template-columns:1fr}section.topic{padding:22px 18px}}
+body.dark{--bg:#06112b;--tx:#dbe7ff;--w:rgba(14,34,74,.78);--mu:#8fa6cf;--b:#0e3a8a;--b2:#3fb2ff;background:radial-gradient(ellipse at 50% -10%,#10316b 0,#06112b 60%) fixed}
+body.dark .topic,body.dark .card{border:1px solid rgba(80,160,255,.2);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+body.dark nav{background:rgba(6,17,43,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(80,160,255,.2)}
+header{position:relative;text-align:center;padding:60px 18px 56px;overflow:hidden;color:#fff;background:linear-gradient(180deg,#1a3c6e,#2f6fd0)}
+body.dark header{background:radial-gradient(circle at 50% 78%,rgba(46,125,255,.38),transparent 55%),linear-gradient(180deg,#0a1f4a,#06112b)}
+header h1{font-size:clamp(2.3rem,6.5vw,4.4rem);line-height:1.12;font-weight:800;margin:0 auto 14px;max-width:900px}
+header h1 span{background:linear-gradient(90deg,#4cc3ff,#6aa5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+header .sub{font-size:1.1rem;color:#cfe3ff;max-width:640px;margin:0 auto}
+.cta{display:inline-block;margin-top:24px;padding:14px 34px;border-radius:40px;background:linear-gradient(90deg,#3fc8ff,#b794f6);color:#0b1a3a;font-weight:700;text-decoration:none;box-shadow:0 6px 22px rgba(63,200,255,.35);transition:.25s}.cta:hover{transform:translateY(-3px)}
+.orb{position:relative;width:min(440px,92%);height:290px;margin:34px auto 6px}
+.orb svg{position:absolute;left:50%;top:50%;width:230px;transform:translate(-50%,-50%);filter:drop-shadow(0 0 30px #2f9bff)}
+.fi{position:absolute;font-size:42px;filter:drop-shadow(0 0 12px #5ab8ff);animation:flt 4s ease-in-out infinite}
+@keyframes flt{50%{transform:translateY(-12px)}}
+.cards{margin:10px 0 50px}
+.card .bd h3 a{color:inherit;text-decoration:none}
+.toc{list-style:none;padding:0;margin:8px 0 0;font-size:14px}.toc li{margin:3px 0}.toc a{color:var(--mu);text-decoration:none}.toc a:hover{color:var(--b2)}
+h2.dh{font-size:1.7rem;color:var(--b);margin:34px 0 16px}body.dark h2.dh{color:#9cc2ff}
+.sub-h{scroll-margin-top:70px}
+.cam{position:relative;max-width:520px;aspect-ratio:4/3;margin:8px auto;border-radius:14px;overflow:hidden;background:#000;border:2px solid #1a3c6e;touch-action:none}
+.cam video,.cam img.demo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cam video{transform:scaleX(-1);display:none}
+.cam .oval{position:absolute;left:50%;top:50%;width:44%;height:72%;transform:translate(-50%,-50%);border:2px dashed rgba(255,255,255,.65);border-radius:50%;pointer-events:none}
+.cam .hint{position:absolute;bottom:6px;left:0;right:0;text-align:center;color:#fff;font-size:12px;text-shadow:0 1px 3px #000;pointer-events:none}
+.stk{position:absolute;transform:translate(-50%,-50%);cursor:grab;user-select:none;touch-action:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+.fxl{position:absolute;inset:0;pointer-events:none;overflow:hidden}.fxl span{position:absolute;top:-10%;animation:fall linear forwards}
+@keyframes fall{to{top:105%;transform:rotate(300deg);opacity:.3}}
+p.dsub{color:var(--mu);margin:-8px 0 20px;font-size:1.05rem}
+.dh-wrap{margin-bottom:8px}
 </style>
 </head>
-<body>
+<body class="dark">
 <div id="bar"></div>
 <nav>
-  <a href="#beranda">Beranda</a><a href="#iot">IoT</a><a href="#saas">SaaS</a><a href="#blockchain">Blockchain</a>
-  <a href="#vr">VR</a><a href="#ar">AR</a><a href="#perbandingan">AR vs VR</a><a href="#kesimpulan">Kesimpulan</a><a   href="#video">Video</a><a href="#glosarium">Glosarium</a><a href="#kuis">Kuis</a><a href="#referensi">Referensi</a><a href="#saran">Kritik &amp; Saran</a>
-<a href="#" id="dm" role="button">🌙 Mode</a>
+  <a href="#beranda">Beranda</a><a href="#daftar-isi">Daftar Isi</a><a href="#iot">IoT</a><a href="#saas">SaaS</a><a href="#blockchain">Blockchain</a><a href="#vr">VR</a><a href="#ar">AR</a><a href="#perbandingan">AR vs VR</a><a href="#kesimpulan">Kesimpulan</a><a href="#glosarium">Glosarium</a><a href="#kuis">Kuis</a><a href="#referensi">Pustaka</a><a href="#saran">Kritik &amp; Saran</a>
+  <a href="#" id="dm" role="button">🌙 Mode</a>
 </nav>
 
 <header id="beranda">
-  <h1>Eksplorasi Teknologi Modern: IoT, SaaS, Blockchain, VR &amp; AR</h1>
-  <p>Pengertian, contoh penerapan, dan perbandingan kekuatan AR dibandingkan VR dalam bahasa yang mudah dipahami.</p>
-  <p style="margin-top:14px;font-size:1.15rem">Mari kenalan dengan <b id="tp" style="border-right:2px solid #fff;padding-right:3px"></b></p>
+  <h1>Explore the World<br><span>of Technology</span></h1>
+  <p class="sub">Mengenal inovasi teknologi digital dari IoT, SaaS, Blockchain, VR, hingga AR.</p>
+  <a class="cta" href="#daftar-isi">Learn • Explore • Innovate →</a>
+  <div class="orb"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><radialGradient id="gg" cx="40%" cy="35%"><stop offset="0" stop-color="#7fd6ff"/><stop offset="1" stop-color="#1e6bd6"/></radialGradient></defs><circle cx="100" cy="100" r="82" fill="url(#gg)" stroke="#bfe8ff" stroke-width="6"/><g fill="none" stroke="#bfe8ff" stroke-width="6"><ellipse cx="100" cy="100" rx="38" ry="82"/><line x1="100" y1="18" x2="100" y2="182"/><line x1="18" y1="100" x2="182" y2="100"/><path d="M28 62Q100 80 172 62"/><path d="M28 138Q100 120 172 138"/></g></svg><span class="fi" style="left:8%;top:22%">☁️</span><span class="fi" style="right:6%;top:14%;animation-delay:1s">🥽</span><span class="fi" style="left:22%;bottom:4%;animation-delay:.5s">📱</span><span class="fi" style="right:20%;bottom:0;animation-delay:1.5s">🤖</span></div>
   <div class="by">✍️ Rahmah Aulia Ramadhani &bull; Sistem Informasi, UIN Sumatera Utara &bull; Desember 2026</div>
 </header>
 
 <main>
+  <div id="daftar-isi"><h2 class="dh">🚀 Jelajahi Materi Teknologi</h2>
+  <p class="dsub">Pelajari lima teknologi yang berperan dalam perkembangan dunia digital.</p></div>
   <div class="cards">
-    <a class="card" href="#iot"><img class="th" src="IOT.jpeg" alt="Ilustrasi IoT" loading="lazy"><div class="bd"><h3>Internet of Things</h3><p>Benda sehari-hari yang terhubung internet dan bisa saling bertukar data.</p><span>Baca selengkapnya →</span></div></a>
-    <a class="card" href="#saas"><img class="th" src="sas.jpeg" alt="Ilustrasi SaaS" loading="lazy"><div class="bd"><h3>Software as a Service</h3><p>Aplikasi yang langsung dipakai lewat internet tanpa instal dan tanpa server sendiri.</p><span>Baca selengkapnya →</span></div></a>
-    <a class="card" href="#blockchain"><img class="th" src="BC.jpeg" alt="Ilustrasi Blockchain" loading="lazy"><div class="bd"><h3>Blockchain</h3><p>Buku catatan digital terdistribusi yang transparan dan sulit dimanipulasi.</p><span>Baca selengkapnya →</span></div></a>
-    <a class="card" href="#vr"><img class="th" src="VR.jpeg" alt="Ilustrasi Virtual Reality" loading="lazy"><div class="bd"><h3>Virtual Reality</h3><p>Dunia virtual tiga dimensi yang membuat pengguna merasa benar-benar berada di dalamnya.</p><span>Baca selengkapnya →</span></div></a>
-    <a class="card" href="#ar"><img class="th" src="AR.jpeg" alt="Ilustrasi Augmented Reality" loading="lazy"><div class="bd"><h3>Augmented Reality</h3><p>Objek digital yang ditambahkan ke dunia nyata lewat layar atau lensa pintar.</p><span>Baca selengkapnya →</span></div></a>
-    <a class="card" href="#perbandingan"><img class="th" src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy"><div class="bd"><h3>Kekuatan AR vs VR</h3><p>Tabel perbandingan keunggulan AR dibandingkan VR.</p><span>Baca selengkapnya →</span></div></a>
+    <div class="card"><img class="th" src="IOT.jpeg" alt="Internet of Things" loading="lazy"><div class="bd"><h3><a href="#iot">1. Internet of Things (IoT)</a></h3><ul class="toc"><li><a href="#s1-1">1.1 Pengertian Internet of Things (IoT)</a></li><li><a href="#s1-2">1.2 Sejarah dan Perkembangan IoT</a></li><li><a href="#s1-3">1.3 Cara Kerja Teknologi IoT</a></li><li><a href="#s1-4">1.4 Contoh Penerapan Internet of Things (IoT)</a></li></ul></div></div>
+    <div class="card"><img class="th" src="sas.jpeg" alt="Software as a Service" loading="lazy"><div class="bd"><h3><a href="#saas">2. Software as a Service (SaaS)</a></h3><ul class="toc"><li><a href="#s2-1">2.1 Pengertian Software as a Service (SaaS)</a></li><li><a href="#s2-2">2.2 Sejarah dan Perkembangan SaaS</a></li><li><a href="#s2-3">2.3 Cara Kerja SaaS dalam Ekosistem Cloud Computing</a></li><li><a href="#s2-4">2.4 Contoh Penerapan SaaS</a></li></ul></div></div>
+    <div class="card"><img class="th" src="BC.jpeg" alt="Blockchain" loading="lazy"><div class="bd"><h3><a href="#blockchain">3. Blockchain</a></h3><ul class="toc"><li><a href="#s3-1">3.1 Pengertian Blockchain</a></li><li><a href="#s3-2">3.2 Sejarah dan Perkembangan Blockchain</a></li><li><a href="#s3-3">3.3 Cara Kerja Blockchain</a></li><li><a href="#s3-4">3.4 Jenis dan Contoh Blockchain</a></li></ul></div></div>
+    <div class="card"><img class="th" src="VR.jpeg" alt="Virtual Reality" loading="lazy"><div class="bd"><h3><a href="#vr">4. Virtual Reality (VR)</a></h3><ul class="toc"><li><a href="#s4-1">4.1 Pengertian Virtual Reality (VR)</a></li><li><a href="#s4-2">4.2 Sejarah dan Perkembangan VR</a></li><li><a href="#s4-3">4.3 Cara Kerja dan Contoh Produk VR</a></li></ul></div></div>
+    <div class="card"><img class="th" src="AR.jpeg" alt="Augmented Reality" loading="lazy"><div class="bd"><h3><a href="#ar">5. Augmented Reality (AR)</a></h3><ul class="toc"><li><a href="#s5-1">5.1 Pengertian Augmented Reality (AR)</a></li><li><a href="#s5-2">5.2 Sejarah dan Perkembangan AR</a></li><li><a href="#s5-3">5.3 Cara Kerja AR</a></li></ul></div></div>
+    <div class="card"><img class="th" src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy"><div class="bd"><h3><a href="#perbandingan">6. Perbandingan Kekuatan AR dan VR</a></h3><ul class="toc"><li><a href="#s6-1">6.1 Tabel Perbandingan</a></li><li><a href="#s6-2">6.2 Geser: dari VR ke AR</a></li><li><a href="#s6-3">6.3 Pertanyaan yang Sering Muncul</a></li><li><a href="#s6-4">6.4 Video Penjelasan</a></li></ul></div></div>
   </div>
+  <p style="font-size:14px;color:var(--mu)">Bagian lainnya: <a href="#kesimpulan">Kesimpulan</a> • <a href="#glosarium">Kartu Istilah</a> • <a href="#kuis">Kuis</a> • <a href="#referensi">Daftar Pustaka</a> • <a href="#saran">Kritik &amp; Saran</a></p>
 
   <section class="topic" id="iot">
-    <h2><em>01</em>Pengertian Internet of Things (IoT)</h2>
-    <figure><img src="IOT.jpeg" alt="Penerapan Internet of Things" loading="lazy"><figcaption>Penerapan Internet of Things</figcaption></figure>
+    <h2><em>01</em>Internet of Things (IoT)</h2>
+    <figure><img src="IOT.jpeg" alt="Ilustrasi Internet of Things" loading="lazy"><figcaption>Ilustrasi Internet of Things</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Benda sehari-hari + sensor + internet = bisa saling bertukar data dan dikendalikan dari jauh.</div>
-    <p>Internet of Things (IoT) adalah jaringan objek fisik (“things”) yang dilengkapi sensor, aktuator, RFID, perangkat lunak, penyimpanan, dan tautan komunikasi untuk mengumpulkan data, menganalisisnya, serta memantau dan mengendalikan lingkungan yang ditargetkan. IoT menghubungkan jaringan informasi dengan objek dan lokasi nyata untuk memenuhi kebutuhan di masa mendatang (Choudhary, 2024).</p>
-    <h3>Cara kerja singkat</h3>
-    <ol><li><b>Sensor</b> menangkap data (suhu, gerak, lokasi, detak jantung).</li><li><b>Konektivitas</b> mengirim data lewat Wi-Fi, Bluetooth, atau jaringan seluler.</li><li><b>Pemrosesan</b> dilakukan di cloud atau perangkat itu sendiri.</li><li><b>Aksi/tampilan</b>: pengguna menerima notifikasi atau perangkat bergerak otomatis.</li></ol>
-    <h3>Contoh penerapan IoT</h3>
-    <div class="chips"><b>🏠 Smart Home</b><b>🩺 Healthcare</b><b>🏭 Industrial IoT</b><b>🚗 Transportasi Cerdas</b><b>🌾 Smart Agriculture</b><b>🏙️ Smart City</b></div>
+    <h3 class="sub-h" id="s1-1">1.1 Pengertian Internet of Things (IoT)</h3>
+    <p>Perkembangan teknologi informasi dalam beberapa tahun terakhir melahirkan berbagai inovasi yang mengubah cara hidup manusia. Salah satu yang paling menonjol adalah Internet of Things (IoT), yaitu konsep yang menghubungkan jaringan informasi dengan objek fisik maupun lokasi nyata (dikenal sebagai 'things') guna mendukung berbagai kebutuhan di masa depan (Choudhary, 2024). Secara teknis, IoT merupakan jaringan yang terdiri atas sensor, aktuator, Radio Frequency Identification (RFID), perangkat lunak, penyimpanan data, serta konektivitas untuk mengumpulkan dan menganalisis informasi dalam memantau maupun mengendalikan lingkungan tertentu. Integrasi teknologi pendukung seperti komputasi kuantum dan nanoteknologi juga turut mendorong peningkatan kecepatan pemrosesan, akurasi penginderaan, serta kapasitas penyimpanan perangkat IoT (Randhawa &amp; Verma, 2023).</p>
+    <h3 class="sub-h" id="s1-2">1.2 Sejarah dan Perkembangan IoT</h3>
+    <p>Konsep IoT tidak muncul secara instan, melainkan melalui tahapan evolusi yang panjang dari eksperimen sederhana hingga ekosistem global seperti saat ini:</p>
     <ul>
-      <li><b>Rumah Pintar (Smart Home):</b> lampu pintar, kamera keamanan, dan termostat yang dikontrol lewat aplikasi. Contoh: Google Nest, Amazon Echo (Alexa).</li>
-      <li><b>Kesehatan (Healthcare):</b> perangkat medis yang memantau kondisi pasien dan mengirim data ke dokter secara <i>real-time</i>. Contoh: Fitbit, monitor tekanan darah pintar.</li>
-      <li><b>Industri (IIoT):</b> sensor pabrik untuk memantau mesin dan proses produksi. Contoh: sistem <i>predictive maintenance</i>.</li>
-      <li><b>Transportasi Cerdas:</b> kendaraan terhubung dengan GPS, sensor jalan, dan aplikasi navigasi. Contoh: mobil otonom seperti Tesla.</li>
-      <li><b>Pertanian Cerdas:</b> sensor kelembapan tanah, suhu, dan kebutuhan tanaman. Contoh: irigasi otomatis berbasis IoT.</li>
-      <li><b>Kota Pintar:</b> pengelolaan lalu lintas, pencahayaan jalan, dan pengumpulan sampah. Contoh: parkir cerdas dan lampu lalu lintas pintar.</li>
+    <li><b>1980: </b>Cikal bakal IoT dimulai ketika para programmer di Universitas Carnegie Mellon menghubungkan mesin penjual Coca-Cola ke internet untuk memantau suhu pendingin dan ketersediaan stok minuman secara daring.</li>
+    <li><b>1997: </b>Paul Saffo menyampaikan gagasan awal mengenai potensi besar teknologi sensor di masa mendatang.</li>
+    <li><b>1999: </b>Istilah Internet of Things (IoT) pertama kali diperkenalkan oleh Kevin Ashton dalam konteks pemanfaatan teknologi RFID.</li>
+    <li><b>Era Modern: </b>Berkat kemajuan perangkat seluler, cloud computing, Wi-Fi, sensor pintar, dan kode QR, IoT berkembang pesat dan diterapkan di berbagai sektor—mulai dari rumah pintar, kesehatan, transportasi (seperti mobil otonom dan e-tiket), hingga kota pintar—dengan perhatian khusus pada keamanan data dari ancaman siber (Syahfitri, 2025).</li>
     </ul>
-    <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Otomatisasi, efisiensi waktu dan energi, serta pemantauan jarak jauh.</div><div class="con"><h4>⚠️ Tantangan</h4>Keamanan data, privasi, dan ketergantungan pada jaringan internet (Randhawa &amp; Verma, 2023).</div></div>
-    <div class="fact">💡 <b>Tahukah kamu?</b> Jam tangan pintar yang kamu pakai sudah termasuk perangkat IoT, karena sensornya mengirim data ke aplikasi di ponsel.</div>
-      <h3>🧪 Coba sendiri: kebun pintar berbasis IoT</h3>
+    <h3 class="sub-h" id="s1-3">1.3 Cara Kerja Teknologi IoT</h3>
+    <p>Agar dapat beroperasi secara otomatis tanpa pengawasan manusia secara terus-menerus, teknologi IoT bekerja melalui alur berikut:</p>
+    <ol>
+    <li><b>Identifikasi Unik:</b> Setiap perangkat diberikan alamat IP unik agar dapat terhubung ke jaringan internet dan saling mengenali satu sama lain.</li>
+    <li><b>Komunikasi Otomatis (M2M):</b> Perangkat dilengkapi sensor, perangkat lunak, dan sistem operasi untuk menjalankan perintah pemrograman serta berkomunikasi secara mandiri antarperangkat (machine-to-machine).</li>
+    <li><b>Pengumpulan dan Pengiriman Data:</b> Sensor mengumpulkan serta memproses data berdasarkan perubahan variabel lingkungan, lalu mengirimkannya melalui jaringan untuk dianalisis.</li>
+    <li><b>Pengawasan dan Keamanan:</b> Manusia berperan sebagai pengawas yang dapat mengendalikan perangkat dari jarak jauh, didukung perlindungan privasi melalui manajemen identitas, autentikasi, dan otorisasi (Syahfitri, 2025).</li>
+    </ol>
+    <h3 class="sub-h" id="s1-4">1.4 Contoh Penerapan Internet of Things (IoT)</h3>
+    <p>Berdasarkan cara kerja tersebut, IoT kini telah diterapkan secara luas di berbagai bidang kehidupan sehari-hari:</p>
+    <ol>
+    <li><b>Rumah Pintar (Smart Home):</b> Perangkat rumah tangga seperti lampu pintar, kamera keamanan, dan termostat yang dapat dikontrol melalui aplikasi ponsel. Contoh: Google Nest dan Amazon Echo (Alexa).</li>
+    <li><b>Kesehatan (Healthcare):</b> Perangkat medis yang memantau kondisi pasien dan mengirimkan data ke dokter secara real-time. Contoh: Fitbit dan monitor tekanan darah pintar.</li>
+    <li><b>Industri (Industrial IoT / IIoT):</b> Pemanfaatan sensor pabrik untuk memantau kinerja mesin dan proses produksi guna mencegah kerusakan mendadak. Contoh: sistem predictive maintenance.</li>
+    <li><b>Transportasi Cerdas (Smart Transportation):</b> Kendaraan yang terintegrasi dengan GPS, sensor jalan, dan aplikasi navigasi. Contoh: mobil otonom seperti Tesla.</li>
+    <li><b>Pertanian Cerdas (Smart Agriculture):</b> Penggunaan sensor untuk memantau kelembapan tanah, suhu, dan kebutuhan nutrisi tanaman secara otomatis. Contoh: sistem irigasi otomatis berbasis IoT.</li>
+    <li><b>Kota Pintar (Smart Cities):</b> Penerapan IoT untuk mengelola lalu lintas, pencahayaan jalan, dan pengumpulan sampah agar lebih efisien. Contoh: sistem parkir cerdas dan lampu lalu lintas pintar (Erwin et al., 2023).</li>
+    </ol>
+    <h3>🧪 Coba sendiri: kebun pintar berbasis IoT</h3>
     <p>Geser tiga sensor di bawah, lalu lihat data berjalan dari sensor sampai ke aplikasi, dan perangkat mana yang menyala otomatis.</p>
     <div class="simbox">
       <label>🌡️ Suhu udara: <b id="tv">28</b>°C</label><input type="range" id="ts" min="20" max="40" value="28">
@@ -166,20 +209,40 @@ body.dark .acts div{background:#1d2b44;color:#9aa8bd}body.dark .acts div.on{back
       <div class="cap" id="iMsg" style="margin-top:10px"></div>
     </div>
     <div class="cap">Aturan contoh: tanah di bawah 30% → pompa menyala; suhu di atas 32°C → kipas menyala; cahaya di bawah 30% → lampu tumbuh menyala.</div>
+  
   </section>
 
   <section class="topic" id="saas">
-    <h2><em>02</em>Pengertian Software as a Service (SaaS)</h2>
-    <figure><img src="sas.jpeg" alt="Ilustrasi layanan SaaS" loading="lazy"><figcaption>Ilustrasi layanan SaaS</figcaption></figure>
+    <h2><em>02</em>Software as a Service (SaaS)</h2>
+    <figure><img src="sas.jpeg" alt="Ilustrasi Software as a Service" loading="lazy"><figcaption>Ilustrasi Software as a Service</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Aplikasi tinggal dipakai lewat internet: bayar langganan, tanpa instal, tanpa server sendiri.</div>
-    <p>SaaS adalah layanan berbasis cloud yang memungkinkan pelanggan mengakses perangkat lunak yang disediakan oleh <i>cloud provider</i>. Siapa saja dapat memanfaatkannya tanpa membangun server atau infrastruktur baru. Perangkat lunak disimpan di pusat data dan dikelola penyedia SaaS, sehingga pengguna hanya memerlukan koneksi jaringan untuk menikmati layanan melalui internet atau jaringan nirkabel (Li &amp; Kumar, 2022; Zaki dkk., 2023).</p>
-    <p>Aplikasi SaaS tumbuh pesat dalam sepuluh tahun terakhir karena menghapus rintangan menjangkau pengguna, memungkinkan interaksi langsung, dan semakin terintegrasi dalam aktivitas bisnis maupun kehidupan sehari-hari melalui analisis bisnis dan penawaran harga yang kreatif (Li &amp; Kumar, 2022).</p>
-    <h3>Ciri-ciri SaaS</h3>
-    <ul><li>Diakses lewat browser atau aplikasi, tanpa instalasi rumit.</li><li>Biaya berlangganan (bulanan/tahunan), bukan membeli lisensi sekali bayar.</li><li>Pembaruan dan perawatan dilakukan penyedia layanan.</li></ul>
-    <h3>Contoh aplikasi SaaS</h3>
-    <div class="chips"><b>Google Workspace</b><b>Microsoft Office 365</b><b>Salesforce</b><b>Dropbox</b></div>
-    <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Hemat biaya infrastruktur, mudah diakses dari mana saja, dan selalu versi terbaru.</div><div class="con"><h4>⚠️ Tantangan</h4>Butuh internet stabil dan data tersimpan pada penyedia layanan.</div></div>
-      <h3>🧪 Coba sendiri: beli lisensi atau berlangganan?</h3>
+    <h3 class="sub-h" id="s2-1">2.1 Pengertian Software as a Service (SaaS)</h3>
+    <p>Selain menghubungkan perangkat fisik melalui IoT, kemajuan jaringan juga mendorong pergeseran cara penyediaan perangkat lunak ke arah komputasi awan (cloud computing). Salah satu model yang paling populer adalah Software as a Service (SaaS), yakni layanan berbasis cloud yang memungkinkan pengguna mengakses perangkat lunak langsung melalui penyedia cloud tanpa harus membangun server atau infrastruktur sendiri. Seluruh perangkat lunak disimpan di pusat data dan dikelola oleh penyedia SaaS, sehingga pengguna cukup memiliki koneksi internet atau jaringan nirkabel untuk menggunakannya (Zaki et al., 2023).</p>
+    <p>Selama satu dekade terakhir, aplikasi SaaS mengalami pertumbuhan yang sangat pesat karena mampu menghilangkan hambatan dalam menjangkau pengguna sekaligus mendukung interaksi dan analisis data secara langsung. Melalui pemanfaatan analisis bisnis dan model harga yang fleksibel, SaaS kini semakin terintegrasi dalam aktivitas bisnis maupun kehidupan sehari-hari (Li &amp; Kumar, 2022).</p>
+    <h3 class="sub-h" id="s2-2">2.2 Sejarah dan Perkembangan SaaS</h3>
+    <p>Transformasi perangkat lunak menuju layanan berbasis internet berlangsung secara bertahap:</p>
+    <ul>
+    <li><b>1995 (Gagasan Awal): </b>Larry Ellison, pendiri Oracle, memperkenalkan konsep Network Computing—yakni gagasan agar pengguna cukup terhubung ke server pusat tanpa perlu memasang aplikasi di perangkat lokal. Namun, penerapannya saat itu masih terkendala kecepatan internet yang lambat.</li>
+    <li><b>Akhir 1990-an (Fondasi): </b>Seiring membaiknya infrastruktur jaringan, muncul model Application Service Provider (ASP) yang menjadi landasan awal bagi terbentuknya konsep SaaS.</li>
+    <li><b>Awal 2000-an (Terobosan): </b>Salesforce.com meraih kesuksesan besar dengan model bisnis SaaS, sekaligus membuktikan bahwa perangkat lunak dapat dijual dan digunakan sepenuhnya secara daring (Hostinger, 2026).</li>
+    </ul>
+    <h3 class="sub-h" id="s2-3">2.3 Cara Kerja SaaS dalam Ekosistem Cloud Computing</h3>
+    <p>Secara operasional, model SaaS menyederhanakan penggunaan perangkat lunak melalui tiga mekanisme utama:</p>
+    <ol>
+    <li><b>Pengelolaan Terpusat:</b> Seluruh aplikasi beserta sumber daya TI pendukungnya (seperti server, sistem operasi, dan penyimpanan) disediakan serta dikelola oleh penyedia layanan cloud di server pusat.</li>
+    <li><b>Akses Berbasis Internet:</b> Pengguna dapat langsung mengakses dan mengoperasikan aplikasi melalui koneksi internet dari berbagai perangkat, tanpa perlu melakukan instalasi lokal maupun membeli dan memelihara perangkat keras sendiri.</li>
+    <li><b>Fleksibilitas dan Keamanan:</b> Data dan layanan tersedia kapan saja serta di mana saja, dilengkapi kemampuan penyesuaian kapasitas sesuai kebutuhan (skalabilitas), enkripsi data, dan pencadangan otomatis oleh penyedia layanan (Hostinger, 2026).</li>
+    </ol>
+    <h3 class="sub-h" id="s2-4">2.4 Contoh Penerapan SaaS</h3>
+    <p>Model SaaS telah diadopsi secara luas di berbagai sektor industri untuk menunjang produktivitas dan efisiensi kerja:</p>
+    <ol>
+    <li><b>CRM (Customer Relationship Management):</b> Membantu perusahaan mengelola interaksi pelanggan, melacak prospek penjualan, dan mengoptimalkan pemasaran secara real-time. Contoh: Salesforce, Zoho CRM, HubSpot, dan Freshworks CRM.</li>
+    <li><b>ERP (Enterprise Resource Planning):</b> Mengintegrasikan berbagai proses bisnis inti—seperti perencanaan produksi, persediaan, distribusi, akuntansi, dan sumber daya manusia—dalam satu platform berlangganan daring. Contoh: Oracle NetSuite, Microsoft Dynamics, dan SAP Business ByDesign.</li>
+    <li><b>Email dan Kolaborasi Online:</b> Memungkinkan pengiriman surat elektronik, penjadwalan rapat, berbagi berkas, serta kerja kolaboratif secara real-time dari lokasi mana pun. Contoh: Gmail, Microsoft 365, dan Google Workspace.</li>
+    <li><b>Manajemen Proyek (Project Management):</b> Memudahkan tim mengatur pembagian tugas, memantau progres proyek, dan berkoordinasi melalui papan tugas, kalender, serta penyimpanan berkas. Contoh: Asana, Trello, Upbase, dan Basecamp.</li>
+    <li><b>Alat Desain dan Pemasaran:</b> Memungkinkan pengguna membuat desain grafis, menyunting foto, dan mengelola kampanye media sosial tanpa harus membeli perangkat lunak berlisensi mahal secara tradisional. Contoh: Canva, Adobe Creative Cloud, dan Hootsuite (Sulianta, 2024; Dewaweb, 2026).</li>
+    </ol>
+    <h3>🧪 Coba sendiri: beli lisensi atau berlangganan?</h3>
     <p>Atur jumlah pengguna dan lama pemakaian, lalu bandingkan total biayanya. Angka di sini hanya ilustrasi, bukan harga asli produk.</p>
     <div class="simbox">
       <label>👥 Jumlah pengguna: <b id="uv">10</b> orang</label><input type="range" id="us" min="1" max="50" value="10">
@@ -191,143 +254,189 @@ body.dark .acts div{background:#1d2b44;color:#9aa8bd}body.dark .acts div.on{back
       <div class="cap" id="sVerdict" style="margin-top:10px"></div>
     </div>
     <div class="cap">Asumsi ilustrasi: lisensi Rp2.500.000 per pengguna ditambah server dan perawatan Rp1.000.000 per bulan; SaaS Rp120.000 per pengguna per bulan.</div>
+  
   </section>
 
   <section class="topic" id="blockchain">
-    <h2><em>03</em>Pengertian Blockchain</h2>
-    <figure><img src="BC.jpeg" alt="Ilustrasi teknologi blockchain" loading="lazy"><figcaption>Ilustrasi teknologi blockchain</figcaption></figure>
+    <h2><em>03</em>Blockchain</h2>
+    <figure><img src="BC.jpeg" alt="Ilustrasi Blockchain" loading="lazy"><figcaption>Ilustrasi Blockchain</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Buku catatan digital yang salinannya dipegang banyak komputer, sehingga sangat sulit dipalsukan.</div>
-    <p>Blockchain adalah inovasi pencatatan digital yang tersebar: transaksi disimpan secara permanen dan jelas di berbagai <i>node</i>, sehingga dapat dipastikan keakuratannya tanpa memerlukan pihak berwenang sentral (An dkk., 2023). Teknologi ini dianggap sebagai katalis perubahan global dan dimanfaatkan institusi keuangan untuk meningkatkan inisiatif digitalisasi mereka (Rahman dkk., 2024).</p>
-    <h3>Gambaran sederhana</h3>
-    <p>Bayangkan buku catatan kelas yang salinannya dipegang semua murid. Satu orang tidak bisa mengubah catatan sendirian, karena salinan lain akan menolaknya. Itulah ide dasar blockchain: data tersimpan di banyak tempat dan saling memverifikasi.</p>
-    <h3>4 jenis blockchain &amp; contohnya (Dong dkk., 2023)</h3>
-    <table style="min-width:0"><tr><th>Jenis</th><th>Contoh</th></tr>
-      <tr><td><b>Publik</b></td><td>Bitcoin, Litecoin, Ethereum</td></tr>
-      <tr><td><b>Privat</b></td><td>Hyperledger, Corda, MultiChain</td></tr>
-      <tr><td><b>Konsorsium</b></td><td>Hyperledger, Corda, Quorum</td></tr>
-      <tr><td><b>Hibrida</b></td><td>Dragonchain</td></tr></table>
-    <div class="two" style="margin-top:14px"><div class="pro"><h4>✅ Kelebihan</h4>Transparan, aman, dan data sulit diubah.</div><div class="con"><h4>⚠️ Tantangan</h4>Konsumsi energi, skalabilitas, dan regulasi yang masih berkembang.</div></div>
-      <h3>🧪 Coba sendiri: simulasi blockchain mini</h3>
+    <h3 class="sub-h" id="s3-1">3.1 Pengertian Blockchain</h3>
+    <p>Di tengah meningkatnya kebutuhan akan keamanan dan transparansi data digital, muncul teknologi Blockchain sebagai inovasi pencatatan digital yang tersebar (terdesentralisasi). Teknologi ini menyimpan catatan transaksi secara permanen dan transparan di berbagai komputer jaringan (node), sehingga keabsahan transaksi dapat dipastikan dengan akurat tanpa bergantung pada pihak berwenang sentral (An et al., 2023). Karena keunggulan tersebut, blockchain dipandang sebagai katalis perubahan global dan mulai diadopsi secara luas oleh berbagai institusi keuangan untuk memperkuat digitalisasi layanan mereka (Rahman et al., 2024).</p>
+    <h3 class="sub-h" id="s3-2">3.2 Sejarah dan Perkembangan Blockchain</h3>
+    <p>Evolusi teknologi blockchain berkembang dari teori kriptografi menjadi fondasi sistem digital modern:</p>
+    <ul>
+    <li><b>1991 (Konsep Awal): </b>Stuart Haber dan W. Scott Stornetta memperkenalkan konsep rantai blok yang diamankan secara kriptografi untuk memberi cap waktu (timestamp) pada dokumen digital agar tidak dapat diubah.</li>
+    <li><b>2008 (Gagasan Modern): </b>Sosok atau kelompok dengan nama samaran Satoshi Nakamoto menerbitkan whitepaper Bitcoin yang memadukan kriptografi, jaringan peer-to-peer, dan mekanisme konsensus guna menciptakan sistem transaksi terdesentralisasi tanpa perantara.</li>
+    <li><b>2009 (Peluncuran): </b>Jaringan Bitcoin resmi diluncurkan sebagai implementasi pertama teknologi blockchain di dunia nyata.</li>
+    <li><b>2015 (Era Smart Contract): </b>Vitalik Buterin dan tim meluncurkan Ethereum, memperluas fungsi blockchain dari sekadar pencatatan transaksi keuangan menjadi platform untuk menjalankan kontrak pintar (smart contract) dan aplikasi terdesentralisasi (dApps).</li>
+    <li><b>Era Modern: </b>Pemanfaatan blockchain kini meluas ke luar sektor kripto, seperti manajemen rantai pasok (supply chain), keuangan terdesentralisasi (DeFi), NFT, sistem pemungutan suara, hingga pencatatan data kesehatan dan identitas digital (Lubis et al., 2025).</li>
+    </ul>
+    <h3 class="sub-h" id="s3-3">3.3 Cara Kerja Blockchain</h3>
+    <p>Keamanan dan keandalan blockchain dicapai melalui rangkaian proses verifikasi yang sistematis:</p>
+    <ol>
+    <li><b>Inisiasi Transaksi:</b> Pengguna mengirimkan permintaan transaksi atau data ke dalam jaringan peer-to-peer yang terdiri atas banyak komputer (node).</li>
+    <li><b>Verifikasi (Konsensus):</b> Seluruh node memeriksa keabsahan transaksi menggunakan mekanisme konsensus (seperti Proof of Work atau Proof of Stake) tanpa perantara pihak ketiga seperti bank.</li>
+    <li><b>Pembentukan Blok:</b> Transaksi yang telah terverifikasi dihimpun bersama transaksi lain ke dalam satu "blok" data baru.</li>
+    <li><b>Penghubungan Kriptografi (Hash):</b> Setiap blok diberi kode unik (hash) sekaligus memuat hash dari blok sebelumnya. Keterkaitan inilah yang membentuk rantai blok (blockchain) sehingga data sulit diubah tanpa memengaruhi blok-blok berikutnya.</li>
+    <li><b>Pencatatan Permanen:</b> Blok baru ditambahkan ke buku besar digital (ledger) yang salinannya didistribusikan dan disinkronkan ke seluruh node dalam jaringan, sehingga bersifat transparan dan tahan terhadap pemalsuan (Lubis et al., 2025).</li>
+    </ol>
+    <h3 class="sub-h" id="s3-4">3.4 Jenis dan Contoh Blockchain</h3>
+    <p>Berdasarkan hak akses dan pengelolaannya, blockchain terbagi menjadi empat jenis utama:</p>
+    <ul>
+    <li><b>Blockchain Publik: </b>Terbuka bagi siapa saja untuk berpartisipasi. Contoh: Bitcoin, Litecoin, dan Ethereum.</li>
+    <li><b>Blockchain Privat: </b>Akses dibatasi untuk organisasi atau pihak tertentu. Contoh: Hyperledger, Corda, dan MultiChain.</li>
+    <li><b>Blockchain Konsorsium: </b>Dikelola bersama oleh sekelompok organisasi. Contoh: Hyperledger, Corda, dan Quorum.</li>
+    <li><b>Blockchain Hibrida: </b>Menggabungkan elemen publik dan privat sesuai kebutuhan. Contoh: Dragonchain (Coinvestasi, 2022).</li>
+    </ul>
+    <h3>🧪 Coba sendiri: simulasi blockchain mini</h3>
     <p>Ubah isi salah satu blok, lalu lihat apa yang terjadi pada blok-blok sesudahnya. (Hash di sini versi sederhana, khusus untuk simulasi.)</p>
     <div id="bcs"></div><button class="send" id="bcr" style="margin-top:10px;padding:8px 20px">Reset</button>
+  
   </section>
 
   <section class="topic" id="vr">
-    <h2><em>04</em>Pengertian Virtual Reality (VR)</h2>
+    <h2><em>04</em>Virtual Reality (VR)</h2>
     <figure><img src="VR.jpeg" alt="Ilustrasi Virtual Reality" loading="lazy"><figcaption>Ilustrasi Virtual Reality</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Pindah sepenuhnya ke dunia virtual lewat headset.</div>
-    <p><b>Virtual Reality (VR)</b> adalah teknologi yang menciptakan lingkungan tiga dimensi buatan komputer sehingga pengguna merasa seakan-akan berada di dalamnya. VR kini menawarkan potensi besar karena telah mengatasi tantangan teknis yang sebelumnya menghalangi penerimaan luas di kalangan peneliti dan pengguna (Marougkas dkk., 2023; Widyastuti, 2026).</p>
-    <h3>Tiga jenis VR (Marougkas dkk., 2023)</h3>
+    <h3 class="sub-h" id="s4-1">4.1 Pengertian Virtual Reality (VR)</h3>
+    <p>Selain teknologi pengelolaan data dan jaringan, inovasi digital juga merambah pengalaman visual dan interaktif melalui Virtual Reality (VR). Saat ini, VR memiliki potensi besar karena telah berhasil mengatasi berbagai kendala teknis yang sebelumnya membatasi penerimaannya di kalangan peneliti maupun pengguna umum (Marougkas et al., 2023).</p>
+    <p>Secara umum, teknologi VR dibagi menjadi tiga kategori berdasarkan tingkat keterlibatan penggunanya: (1) sepenuhnya imersif, yang memanfaatkan headset VR atau Head-Mounted Display (HMD), perangkat kontrol, serta sensor gerakan agar pengguna merasa berada langsung di dalam dunia virtual; (2) semi-imersif, yang menggunakan grafis tiga dimensi pada komputer berperforma tinggi dengan layar besar; dan (3) non-imersif, yang mengandalkan layar monitor biasa, keyboard, dan mouse (Dhar et al., 2023).</p>
+    <h3 class="sub-h" id="s4-2">4.2 Sejarah dan Perkembangan VR</h3>
+    <p>Perjalanan VR menuju perangkat modern telah berlangsung sejak lebih dari satu abad lalu:</p>
     <ul>
-      <li><b>Sepenuhnya imersif:</b> gambar ditampilkan lewat headset VR (HMD), perangkat kontrol, sensor gerakan, atau proyeksi besar, sehingga pengguna merasa dipindahkan ke dunia virtual.</li>
-      <li><b>Semi-imersif:</b> grafis tiga dimensi dari komputer berperforma tinggi yang terhubung ke layar besar.</li>
-      <li><b>Non-imersif:</b> mengandalkan layar, keyboard, dan mouse.</li>
+    <li><b>1800-an: </b>Gagasan menciptakan realitas alternatif mulai muncul seiring berkembangnya teknik fotografi.</li>
+    <li><b>1838–1839: </b>Stereoskop pertama ditemukan menggunakan dua cermin kembar untuk memproyeksikan gambar, lalu dikembangkan menjadi View-Master yang dipatenkan pada tahun 1939.</li>
+    <li><b>1956: </b>Morton Heilig menciptakan simulasi Sensorama—perangkat multisensor yang menghadirkan sensasi berkendara sepeda motor lengkap dengan tampilan jalan, suara mesin, getaran, dan aroma.</li>
+    <li><b>1960: </b>Morton Heilig mematenkan Telesphere Mask, yang mulai menarik minat banyak investor di bidang simulasi visual.</li>
+    <li><b>Pertengahan 1980-an: </b>Istilah "virtual reality" mulai dipopulerkan oleh Jaron Lanier (pendiri VPL Research) yang mengembangkan perangkat seperti kacamata (goggle) dan sarung tangan khusus VR.</li>
+    <li><b>Era Modern: </b>VR terus berkembang menjadi teknologi berkualitas tinggi yang semakin mudah diakses dengan harga lebih terjangkau (Nesabamedia, 2026).</li>
     </ul>
-    <h3>Contoh produk VR</h3>
-    <div class="chips"><b>Oculus Rift S</b><b>PlayStation VR</b><b>Google Expeditions</b></div>
-    <p>VR juga dimanfaatkan dalam pendidikan kedokteran dan layanan klinis, misalnya untuk latihan prosedur tanpa risiko pada pasien nyata (Dhar dkk., 2023).</p>
-    <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Pengalaman imersif dan aman untuk simulasi berisiko tinggi.</div><div class="con"><h4>⚠️ Tantangan</h4>Perangkat mahal dan dapat memicu <i>motion sickness</i>.</div></div>
-      <h3>🧪 Coba sendiri: tur dunia virtual (VR)</h3>
+    <h3 class="sub-h" id="s4-3">4.3 Cara Kerja dan Contoh Produk VR</h3>
+    <p>Prinsip utama VR adalah memanipulasi indera agar lingkungan buatan terasa nyata sekaligus memutus sementara persepsi pengguna dari dunia fisik di sekitarnya:</p>
+    <ul>
+    <li><b>Perangkat Utama: </b>Pengguna memakai headset VR—baik jenis VR box standar berbasis smartphone maupun headset khusus seperti Oculus Rift yang memiliki layar terintegrasi dan terhubung ke komputer melalui Bluetooth.</li>
+    <li><b>Proyeksi Tiga Dimensi (3D): </b>Headset VR menampilkan dua sudut pandang gambar ke masing-masing mata, yang kemudian digabungkan oleh otak menjadi ruang tiga dimensi sehingga pengguna dapat melihat sekeliling hingga 360 derajat.</li>
+    <li><b>Perangkat Pendukung: </b>Penggunaan headphone (untuk efek audio spasial) dan joystick (untuk interaksi tangan) memperkuat rasa keterlibatan pengguna di dalam dunia virtual (Nesabamedia, 2026).</li>
+    </ul>
+    <p>Beberapa contoh produk VR yang banyak dikenal antara lain Headset VR Oculus Rift S, Konsol Virtual Reality PlayStation, dan Google Expeditions (Google Books, 2026).</p>
+    <h3>🧪 Coba sendiri: tur dunia virtual (VR)</h3>
     <p>Pilih sebuah dunia, lalu <b>seret atau geser</b> pemandangannya ke kiri dan kanan seolah-olah kamu menengok di dalam headset VR.</p>
     <div class="tabs" id="vrtabs"><button class="pill" data-k="angkasa">🚀 Luar Angkasa</button><button class="pill" data-k="laut">🌊 Dasar Laut</button><button class="pill" data-k="museum">🏛️ Museum</button></div>
     <div class="vrs" id="vrs"><div class="w" id="vrw"></div><div class="hud">👀 Seret untuk menengok kiri–kanan</div></div>
     <div class="tabs"><button class="pill" id="vrl">◀ Tengok kiri</button><button class="pill" id="vrr">Tengok kanan ▶</button></div>
     <div class="cap" id="vrt"></div>
+  
   </section>
 
   <section class="topic" id="ar">
-    <h2><em>05</em>Pengertian Augmented Reality (AR)</h2>
+    <h2><em>05</em>Augmented Reality (AR)</h2>
     <figure><img src="AR.jpeg" alt="Ilustrasi Augmented Reality" loading="lazy"><figcaption>Ilustrasi Augmented Reality</figcaption></figure>
     <div class="intinya">📌 <b>Intinya:</b> Dunia nyata ditambah objek digital lewat layar ponsel atau kacamata pintar.</div>
-    <p>AR adalah representasi lingkungan fisik nyata, langsung maupun tidak langsung, yang ditingkatkan dengan informasi virtual buatan komputer. AR dikenal sebagai antarmuka interaktif yang mengubah layar laptop, <i>smartphone</i>, dan tablet menjadi antarmuka yang lebih intuitif untuk berinteraksi dengan dunia maya secara alami (Koumpouros, 2024; Widyastuti, 2026).</p>
-    <p>Walau banyak keuntungannya, AR masih menghadapi tantangan seperti kendala teknologi, pembatasan hukum, dan masalah etika.</p>
-    <h3>Contoh penerapan AR</h3>
-    <div class="chips"><b>🎮 Game</b><b>📲 Media Sosial</b><b>🏥 Dunia Medis</b><b>🔍 Google Lens</b><b>🎭 Filter TikTok</b></div>
-    <p>Di dunia medis, AR dipakai untuk membantu visualisasi dan pembelajaran (Rani dkk., 2025).</p>
-      <div class="two"><div class="pro"><h4>✅ Kelebihan</h4>Mudah diakses lewat <i>smartphone</i>, pengguna tetap terhubung dengan dunia nyata, dan membuat belajar maupun berbelanja jadi lebih interaktif.</div><div class="con"><h4>⚠️ Tantangan</h4>Kendala teknologi, pembatasan hukum, dan masalah etika, serta kebutuhan perangkat yang mendukung.</div></div>
-      <h3>🧪 Coba sendiri: dekorasi ruangan dengan AR</h3>
-    <p>Pilih objek virtual, lalu <b>klik di dalam ruangan</b> untuk menaruhnya, seperti fitur penata furnitur AR di ponsel. Perhatikan bahwa ruangan nyata tetap terlihat, sedangkan objek virtual hanya ditambahkan di atasnya. Bandingkan dengan simulasi VR di atas, yang mengganti seluruh pandanganmu.</p>
-    <div class="tabs" id="artabs"><button class="pill on" data-o="🛋️">🛋️ Sofa</button><button class="pill" data-o="🪴">🪴 Tanaman</button><button class="pill" data-o="💡">💡 Lampu</button><button class="pill" data-o="🖼️">🖼️ Lukisan</button></div>
-    <div class="room" id="room"><span class="tag">Ruangan nyata</span><span class="rw" style="left:15%;top:30%">🪟</span><span class="rw" style="left:88%;top:42%">🚪</span><span class="rw" style="left:50%;top:80%">🧺</span></div>
-    <div class="tabs"><button class="pill" id="arx">AR: ON</button><button class="pill" id="arr">Hapus semua</button><span class="cap" id="arc" style="align-self:center">Objek virtual: 0</span></div>
+    <h3 class="sub-h" id="s5-1">5.1 Pengertian Augmented Reality (AR)</h3>
+    <p>Berbeda dengan VR yang membawa pengguna masuk sepenuhnya ke dunia maya, Augmented Reality (AR) menyajikan representasi lingkungan fisik nyata—baik secara langsung maupun tidak langsung—yang diperkaya dengan informasi virtual buatan komputer. AR dikenal sebagai antarmuka interaktif yang inovatif karena mengubah layar tradisional pada laptop, smartphone, dan tablet menjadi media interaksi digital yang lebih intuitif dan alami (Koumpouros, 2024). Meskipun menawarkan banyak manfaat, penerapan AR tetap menghadapi sejumlah tantangan penting, mulai dari kendala teknis, batasan hukum, hingga persoalan etika (Rani et al., 2025).</p>
+    <p>Dalam kehidupan sehari-hari, AR telah banyak diterapkan pada gim, media sosial, dunia medis, Google Lens, filter TikTok, dan berbagai aplikasi interaktif lainnya (Google Books, 2026).</p>
+    <h3 class="sub-h" id="s5-2">5.2 Sejarah dan Perkembangan AR</h3>
+    <p>Perkembangan AR beriringan dengan kemajuan komputasi grafis dan teknologi perangkat seluler:</p>
+    <ul>
+    <li><b>1960-an: </b>Ivan Sutherland menciptakan Head-Mounted Display (HMD) pertama bernama Sword of Damocles, yang mampu menampilkan grafik komputer sederhana di atas pemandangan dunia nyata.</li>
+    <li><b>1990-an–2000-an: </b>Riset AR berkembang menjadi dua pendekatan utama, yakni Marker-based AR (menggunakan penanda visual seperti gambar atau kode) dan Markerless AR (menggunakan teknologi pemetaan seperti Simultaneous Localization and Mapping / SLAM tanpa penanda visual).</li>
+    <li><b>Era Modern &amp; Seluler: </b>Peningkatan kualitas sensor dan daya komputasi menjadikan smartphone sebagai platform utama AR karena dilengkapi kamera, sensor gerak, serta kemudahan akses bagi masyarakat luas (PT. Lintas Jaringan Nusantara, 2025).</li>
+    </ul>
+    <h3 class="sub-h" id="s5-3">5.3 Cara Kerja AR</h3>
+    <p>Agar elemen digital dapat menyatu dengan lingkungan nyata secara akurat, AR bekerja melalui empat tahapan dan komponen inti:</p>
+    <ol>
+    <li><b>Pengumpulan Data Sensor:</b> Kamera dan sensor perangkat (seperti akselerometer untuk gerak, GPS untuk lokasi, serta kompas solid-state untuk orientasi) menangkap kondisi lingkungan dan posisi pengguna.</li>
+    <li><b>Pemrosesan dan Pemetaan (SLAM):</b> Perangkat lunak mengolah gambar atau video untuk mendeteksi objek dan permukaan, lalu menerapkan metode SLAM guna menyelaraskan posisi serta orientasi secara real-time.</li>
+    <li><b>Proyeksi Konten Virtual:</b> Elemen digital—seperti teks, gambar, model 3D, maupun objek interaktif—diproyeksikan langsung di atas dunia nyata sesuai sudut pandang pengguna.</li>
+    <li><b>Komponen Pendukung Utama:</b> Ekosistem AR mengandalkan kamera dan sensor, proyeksi (proyektor kecil untuk menampilkan konten ke permukaan), serta refleksi (cermin kecil atau ganda untuk mengarahkan cahaya ke mata dan kamera) (PT. Lintas Jaringan Nusantara, 2025).</li>
+    </ol>
+    <h3>🧪 Coba sendiri: filter AR ala TikTok</h3>
+    <p>Nyalakan kamera (atau pakai gambar demo), pilih filter warna, tambahkan stiker AR lalu <b>seret stiker ke wajahmu</b>, dan coba efek jatuh. Posisikan wajah di dalam oval. Kamera hanya diproses di perangkatmu dan tidak diunggah ke mana pun.</p>
+    <div class="tabs"><button class="pill" id="camOn">📷 Nyalakan kamera</button><button class="pill" id="shot">📸 Ambil foto</button><button class="pill" id="stkClear">🗑️ Hapus stiker</button></div>
+    <div class="cam" id="cam"><img class="demo" id="cdemo" src="AR.jpeg" alt="Gambar demo AR"><video id="cv" autoplay playsinline muted></video><div class="oval"></div><div class="ov" id="ov"></div><div class="fxl" id="fx"></div><div class="hint">Seret stiker untuk memindahkannya</div></div>
+    <div class="cap" id="camMsg" style="text-align:center">Mode demo (kamera belum dinyalakan).</div>
+    <p style="margin-bottom:4px"><b>Filter warna</b></p>
+    <div class="tabs" id="flt"><button class="pill on" data-f="normal">Normal</button><button class="pill" data-f="vintage">🎞️ Vintage</button><button class="pill" data-f="neon">🌌 Neon</button><button class="pill" data-f="bw">⚫ Hitam Putih</button><button class="pill" data-f="cerah">☀️ Cerah</button><button class="pill" data-f="dreamy">💭 Dreamy</button></div>
+    <p style="margin-bottom:4px"><b>Stiker AR</b></p>
+    <div class="tabs" id="stks"><button class="pill" data-e="👑">👑</button><button class="pill" data-e="🕶️">🕶️</button><button class="pill" data-e="🎀">🎀</button><button class="pill" data-e="🌸">🌸</button><button class="pill" data-e="⭐">⭐</button><button class="pill" data-e="❤️">❤️</button></div>
+    <p style="margin-bottom:4px"><b>Efek</b></p>
+    <div class="tabs" id="fxs"><button class="pill on" data-x="">Tanpa efek</button><button class="pill" data-x="✨">✨ Bintang</button><button class="pill" data-x="💖">💖 Hati</button><button class="pill" data-x="❄️">❄️ Salju</button></div>
+    <div class="cap">Catatan: di aplikasi TikTok asli, stiker mengikuti wajah secara otomatis lewat pelacakan wajah. Di simulasi ini, kamu memindahkannya sendiri untuk memahami prinsip AR: objek virtual ditempatkan di atas gambar dunia nyata dari kamera.</div>
+  
   </section>
 
   <section class="topic" id="perbandingan">
-    <h2><em>06</em>Kekuatan AR Dibandingkan VR</h2>
+    <h2><em>06</em>Perbandingan Kekuatan AR dan VR</h2>
     <figure><img src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy"><figcaption>Perbedaan VR dan AR</figcaption></figure>
-    <h3>🔀 Geser: dari VR ke AR</h3>
+    <div class="intinya">📌 <b>Intinya:</b> AR menambahkan objek digital ke dunia nyata, sedangkan VR memindahkanmu sepenuhnya ke dunia virtual.</div>
+    <h3 class="sub-h" id="s6-1">6.1 Tabel Perbandingan</h3>
+    <p>Meskipun sama-sama mengolah pengalaman visual berbasis komputer, AR dan VR memiliki keunggulan yang saling melengkapi sesuai konteks penggunaannya. Berikut ringkasan perbandingan keduanya:</p>
+    <div class="tw"><table><tr><th>Aspek Kekuatan</th><th>Keunggulan AR (Augmented Reality)</th><th>Perbandingan / Catatan terhadap VR</th></tr><tr><td><b>Pandangan &amp; Persepsi Dunia Nyata</b></td><td>Menampilkan elemen digital langsung di atas dunia nyata melalui lensa tembus pandang (see-through), sehingga pengguna melihat objek asli secara jelas dan alami.</td><td>VR mengandalkan umpan balik kamera/sensor inframerah (passthrough) dengan tampilan beresolusi lebih rendah dan abu-abu (grayscale).</td></tr><tr><td><b>Kenyamanan Visual (Visual Comfort)</b></td><td>Dinilai lebih nyaman secara visual oleh partisipan karena tidak terisolasi dari lingkungan fisik sekitar.</td><td>VR berpotensi memicu kelelahan visual atau motion sickness / cybersickness saat melihat tampilan kamera atau simulasi tertentu.</td></tr><tr><td><b>Interaksi Gestur Alami &amp; Tanpa Kontroler</b></td><td>Menggunakan gestur tangan alami (seperti tap, grab, dan pinch) tanpa perlu memegang kontroler khusus, sehingga terasa lebih menyatu dengan ruang fisik.</td><td>VR mengandalkan handheld motion controllers dengan tombol/pemicu yang lebih presisi dan responsif, tetapi memerlukan adaptasi awal terhadap kontroler.</td></tr><tr><td><b>Pemahaman Visual &amp; Tugas Multi-Level</b></td><td>Membantu memvisualisasikan konsep kompleks dan tugas multi-level (misalnya anatomi gigi hingga 93% siswa merasa lebih paham, serta desain sirkuit logika).</td><td>VR sangat unggul untuk simulasi berisiko tinggi dan imersi penuh (seperti bedah ortopedi atau keselamatan konstruksi), sementara AR menonjol untuk visualisasi kontekstual dan tugas multi-level.</td></tr><tr><td><b>Pembelajaran Mandiri &amp; Aksesibilitas</b></td><td>Mendukung pembelajaran mandiri yang fleksibel dan dapat diterapkan pada konteks dengan keterbatasan sumber daya.</td><td>VR sering menghadapi kendala biaya setup awal perangkat keras/lunak yang relatif tinggi.</td></tr></table></div>
+    <div class="cap"><i>Sumber: (Kyaw et al., 2023; JPTM UPR, 2026)</i></div>
+    <h3 class="sub-h" id="s6-2">6.2 🔀 Geser: dari VR ke AR</h3>
     <div class="cmp" style="--p:50%"><img src="AR.jpeg" alt="Augmented Reality"><img class="top" src="VR.jpeg" alt="Virtual Reality"><span class="l">VR</span><span class="r">AR</span></div>
     <input type="range" id="rg" min="0" max="100" value="50" aria-label="Geser untuk membandingkan VR dan AR">
-    <p>Berikut perbandingan keunggulan AR dibanding VR (Kyaw dkk., 2023; Arafat dkk., 2026).</p>
-    <div class="tw"><table>
-      <tr><th>Aspek Kekuatan</th><th>Keunggulan AR (Augmented Reality)</th><th>Perbandingan / Catatan terhadap VR</th></tr>
-      <tr><td><b>Pandangan &amp; Persepsi Dunia Nyata</b></td><td>Menampilkan elemen digital langsung di atas dunia nyata melalui lensa tembus pandang (<i>see-through</i>), sehingga objek asli terlihat jelas dan alami.</td><td>VR mengandalkan umpan balik kamera/sensor inframerah (<i>passthrough</i>) dengan tampilan beresolusi lebih rendah dan abu-abu (<i>grayscale</i>).</td></tr>
-      <tr><td><b>Kenyamanan Visual</b></td><td>Dinilai lebih nyaman karena pengguna tidak terisolasi dari lingkungan fisik sekitar.</td><td>VR berpotensi memicu kelelahan visual atau <i>motion sickness</i>/<i>cybersickness</i>.</td></tr>
-      <tr><td><b>Interaksi Gestur Alami &amp; Tanpa Kontroler</b></td><td>Memakai gestur tangan alami (<i>tap</i>, <i>grab</i>, <i>pinch</i>) tanpa kontroler khusus, sehingga terasa menyatu dengan ruang fisik.</td><td>VR memakai <i>handheld motion controllers</i> yang lebih presisi dan responsif, tetapi perlu adaptasi awal.</td></tr>
-      <tr><td><b>Pemahaman Visual &amp; Tugas Multi-Level</b></td><td>Membantu memvisualisasikan konsep kompleks dan tugas multi-level (misalnya anatomi gigi, desain sirkuit logika).</td><td>VR unggul untuk simulasi berisiko tinggi dan imersi penuh (bedah ortopedi, keselamatan konstruksi), sedangkan AR menonjol untuk visualisasi kontekstual.</td></tr>
-      <tr><td><b>Pembelajaran Mandiri &amp; Aksesibilitas</b></td><td>Mendukung pembelajaran mandiri yang fleksibel dan dapat diterapkan pada konteks dengan sumber daya terbatas.</td><td>VR sering terkendala biaya awal perangkat keras/lunak yang relatif tinggi.</td></tr>
-    </table></div>
-    <div class="cap">Tabel 1. Perbandingan kekuatan AR dan VR.</div>
-    <h3>Pertanyaan yang sering muncul</h3>
+    <h3 class="sub-h" id="s6-3">6.3 Pertanyaan yang Sering Muncul</h3>
     <details><summary>Apakah AR dan VR itu sama?</summary><p>Tidak. VR membawa pengguna ke dunia virtual sepenuhnya, sedangkan AR menambahkan objek virtual ke dunia nyata.</p></details>
     <details><summary>Mana yang lebih mudah dipakai sehari-hari?</summary><p>AR, karena cukup memakai <i>smartphone</i> dan tidak memerlukan headset khusus.</p></details>
     <details><summary>Apakah VR tidak punya kelebihan?</summary><p>Punya. VR unggul untuk simulasi berisiko tinggi dan imersi penuh.</p></details>
+  
+    <h3 class="sub-h" id="s6-4">6.4 🎬 Video Penjelasan</h3>
+    <div class="vid"><iframe src="https://www.youtube.com/embed/HRkhpjQ7IaE" title="VR dan AR, apa bedanya" loading="lazy" allowfullscreen></iframe></div>
+    <div class="cap">Sumber video: Yusuf, C. (2020, 13 Agustus). Virtual Reality (VR) dan Augmented Reality (AR), Apa sih Perbedaannya?? | VR Indonesia [Video]. YouTube. <a href="https://www.youtube.com/watch?v=HRkhpjQ7IaE" target="_blank" rel="noopener">https://www.youtube.com/watch?v=HRkhpjQ7IaE</a></div>
   </section>
 
   <section class="topic" id="kesimpulan">
     <h2><em>07</em>Kesimpulan</h2>
-    <p>Kemajuan teknologi modern saling melengkapi dalam kehidupan sehari-hari. <b>IoT</b> menghubungkan perangkat fisik untuk mengumpulkan data secara otomatis (Choudhary, 2024), <b>SaaS</b> mempermudah akses perangkat lunak berbasis awan (Li &amp; Kumar, 2022), dan <b>Blockchain</b> menjaga keamanan serta keaslian transaksi digital (An dkk., 2023). Sementara itu, <b>VR</b> dan <b>AR</b> menghadirkan cara interaksi visual yang imersif serta kontekstual di berbagai bidang (Arafat dkk., 2026).</p>
+    <p>Kemajuan teknologi modern saling melengkapi dalam kehidupan sehari-hari. <b>IoT</b> menghubungkan perangkat fisik untuk mengumpulkan data secara otomatis (Choudhary, 2024), <b>SaaS</b> mempermudah akses perangkat lunak berbasis awan (Li &amp; Kumar, 2022), dan <b>Blockchain</b> menjaga keamanan serta keaslian transaksi digital (An et al., 2023). Sementara itu, <b>VR</b> dan <b>AR</b> menghadirkan cara interaksi visual yang imersif serta kontekstual di berbagai bidang (JPTM UPR, 2026).</p>
   </section>
-
-  <section class="topic" id="video">
-    <h2><em>08</em>Video Penjelasan: VR &amp; AR</h2>
-    <div class="vid"><iframe src="https://www.youtube.com/embed/HRkhpjQ7IaE" title="VR dan AR, apa bedanya" loading="lazy" allowfullscreen></iframe></div>
-    <div class="cap">Sumber: Yusuf, C. (2020, 13 Agustus). <i>Virtual Reality (VR) dan Augmented Reality (AR), Apa sih Perbedaannya?? | VR Indonesia</i> [Video]. YouTube. <a href="https://www.youtube.com/watch?v=HRkhpjQ7IaE" target="_blank" rel="noopener">https://www.youtube.com/watch?v=HRkhpjQ7IaE</a></div>
-  </section>
-
   <section class="topic" id="glosarium">
-    <h2><em>09</em>Kartu Istilah</h2>
+    <h2><em>08</em>Kartu Istilah</h2>
     <p>Klik sebuah kartu untuk melihat artinya, klik lagi untuk kembali.</p>
     <div class="gl"><button class="gc" data-d="Alat yang menangkap data dari lingkungan, seperti suhu, gerak, atau cahaya.">Sensor</button><button class="gc" data-d="Layanan komputasi lewat internet: penyimpanan dan aplikasi berada di server penyedia, bukan di komputermu.">Cloud computing</button><button class="gc" data-d="Satu komputer yang ikut menyimpan salinan data di jaringan blockchain.">Node</button><button class="gc" data-d="Kode unik hasil olahan data. Kalau data berubah sedikit saja, hash-nya ikut berubah.">Hash</button><button class="gc" data-d="Kontrak digital yang berjalan otomatis saat syarat yang disepakati terpenuhi.">Smart contract</button><button class="gc" data-d="Perangkat di kepala dengan layar di depan mata untuk menampilkan dunia virtual.">Headset (HMD)</button><button class="gc" data-d="Fitur headset yang menampilkan dunia nyata lewat kamera.">Passthrough</button><button class="gc" data-d="Rasa mual atau pusing setelah memakai VR, mirip motion sickness.">Cybersickness</button></div>
-    <div class="cap">Rujukan tambahan untuk istilah blockchain, hash, dan smart contract: Dong dkk. (2023) dan Mollajafari &amp; Bechkoum (2023). Lihat Daftar Pustaka.</div>
   </section>
-
   <section class="topic" id="kuis">
-    <h2><em>10</em>Kuis Singkat</h2>
+    <h2><em>09</em>Kuis Singkat</h2>
     <div id="quiz"></div><div id="skor"></div>
   </section>
-
   <section class="topic ref" id="referensi">
-    <h2><em>11</em>Daftar Pustaka</h2>
-    <h3>Buku</h3>
-          <ol>
-      <li>Widyastuti, A. (2026). <i>Augmented Reality (AR) dan Virtual Reality (VR)</i>. Penerbit Andi. <a href="https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ?hl=id" target="_blank" rel="noopener"> https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ</a></li>
-      <li>Anggraeni, A. F., Kurniawan, F. I., Indrayani, N., Setiadi, B., &amp; Sudirwo. (2025). <i>Buku Referensi Sistem Informasi Manajemen</i>. PT. Sonpedia Publishing Indonesia. <a href= "https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ?hl=id" target="_blank" rel="noopener"> https://www.google.co.id/books/edition/Buku_Referensi_Sistem_Informasi_Manajeme/pQlLEQAAQBAJ</a></li>
-      <li>Wibowo, A. (2025). <i>Cognitive Computing dan Prediksi AI dalam Analisis Digital</i>. Yayasan Penerbit. <a href="https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/Cognitive_Computing_dan_Prediksi_AI_dala/dLKlEQAAQBAJ</a></li>
-      <li>Khair, R. (2025). <i>Sistem Informasi Manajemen (Inovasi dan Implementasi Berbasis Teknologi Terkini)</i>. UMSU Press. <a href="https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ?hl=id" target="_blank" rel="noopener">https://www.google.co.id/books/edition/SISTEM_INFORMASI_MANAJEMEN_Inovasi_dan_I/XzdWEQAAQBAJ</a></li>
-    </ol>
-    <h3>Jurnal</h3>
-    <ol>
-      <li>An, M., Fan, Q., Yu, H., &amp; Zhao, H. (2023). Blockchain technology research and application: A systematic literature review and future trends. <i>Journal of Data Science and Intelligent Systems, 4</i>(1), 1–12. <a href="https://doi.org/10.47852/bonviewJDSIS32021403" target="_blank" rel="noopener">https://doi.org/10.47852/bonviewJDSIS32021403</a></li>
-      <li>Arafat, M. Y., Elmunsyah, H., &amp; Parhusip, B. R. (2026). Efektivitas augmented reality dan virtual reality pada pendidikan kejuruan: Systematic literature review. <i>Steam Engineering, 7</i>(2), 153–163. <a href="https://e-journal.upr.ac.id/index.php/JPTM/article/view/20666" target="_blank" rel="noopener">https://e-journal.upr.ac.id/index.php/JPTM/article/view/20666</a></li>
-      <li>Choudhary, A. (2024). Internet of Things: A comprehensive overview, architectures, applications, simulation tools, challenges and future directions. <i>Discover Internet of Things, 4</i>(1), 31. <a href="https://doi.org/10.1007/S43926-024-00084-3" target="_blank" rel="noopener">https://doi.org/10.1007/S43926-024-00084-3</a></li>
-      <li>Dhar, E., Upadhyay, U., Huang, Y., Uddin, M., Manias, G., Kyriazis, D., Wajid, U., AlShawaf, H., &amp; Syed Abdul, S. (2023). A scoping review to assess the effects of virtual reality in medical education and clinical care. <i>Digital Health, 9</i>. <a href="https://doi.org/10.1177/20552076231158022" target="_blank" rel="noopener">https://doi.org/10.1177/20552076231158022</a></li>
-      <li>Dong, S., Abbas, K., Li, M., &amp; Kamruzzaman, J. (2023). Blockchain technology and application: An overview. <i>PeerJ Computer Science, 9</i>, e1705. <a href="https://doi.org/10.7717/peerj-cs.1705" target="_blank" rel="noopener">https://doi.org/10.7717/peerj-cs.1705</a></li>
-      <li>Koumpouros, Y. (2024). Revealing the true potential and prospects of augmented reality in education. <i>Smart Learning Environments, 11</i>(1), 2. <a href="https://doi.org/10.1186/S40561-023-00288-0" target="_blank" rel="noopener">https://doi.org/10.1186/S40561-023-00288-0</a></li>
-      <li>Kyaw, N., Gu, M., Croft, E., &amp; Cosgun, A. (2023). Comparing usability of augmented reality and virtual reality for creating virtual bounding boxes of real objects. <i>Applied Sciences, 13</i>(21), 11693. <a href="https://doi.org/10.3390/APP132111693" target="_blank" rel="noopener">https://doi.org/10.3390/APP132111693</a></li>
-      <li>Li, B., &amp; Kumar, S. (2022). Managing Software-as-a-Service: Pricing and operations. <i>Production and Operations Management, 31</i>(6), 2588–2608. <a href="https://doi.org/10.1111/POMS.13729" target="_blank" rel="noopener">https://doi.org/10.1111/POMS.13729</a></li>
-      <li>Marougkas, A., Troussas, C., Krouska, A., &amp; Sgouropoulou, C. (2023). How personalized and effective is immersive virtual reality in education? A systematic literature review for the last decade. <i>Multimedia Tools and Applications, 83</i>(6), 18185–18233. <a href="https://doi.org/10.1007/S11042-023-15986-7" target="_blank" rel="noopener">https://doi.org/10.1007/S11042-023-15986-7</a></li>
-      <li>Mollajafari, S., &amp; Bechkoum, K. (2023). Blockchain technology and related security risks: Towards a seven-layer perspective and taxonomy. <i>Sustainability, 15</i>(18), 13401. <a href="https://doi.org/10.3390/su151813401" target="_blank" rel="noopener">https://doi.org/10.3390/su151813401</a></li>
-      <li>Rahman, S. M. M., Yii, K. J., Masli, E. K., &amp; Voon, M. L. (2024). The blockchain in the banking industry: A systematic review and bibliometric analysis. <i>Cogent Business &amp; Management, 11</i>(1). <a href="https://doi.org/10.1080/23311975.2024.2407681" target="_blank" rel="noopener">https://doi.org/10.1080/23311975.2024.2407681</a></li>
-      <li>Randhawa, R., &amp; Verma, M. (2023). A comprehensive review on recent advancements in the field of Internet of Things, its challenges and future scope. <i>Optoelectronics, Instrumentation and Data Processing, 59</i>(1), 137–147. <a href="https://doi.org/10.3103/S8756699023010156" target="_blank" rel="noopener">https://doi.org/10.3103/S8756699023010156</a></li>
-      <li>Rani, P., Lamba, R., Ghantasala, G. Sp., Sachdeva, R. K., Sharma, R. R., Sungheetha, A., &amp; Bathla, P. (2025). A review of augmented reality in healthcare: Innovations and challenges. <i>Lecture Notes in Networks and Systems, 1325</i>, 427–436. <a href="https://doi.org/10.1007/978-981-96-4071-3_35" target="_blank" rel="noopener">https://doi.org/10.1007/978-981-96-4071-3_35</a></li>
-      <!-- TODO: tambahkan nama jurnal dan tautan untuk artikel Zaki dkk. -->
-      <li>Zaki, A., Damanik, A. P., Syahnur, E. A., Yahya, H., Naufal, M., Hibrizi, F., &amp; Khalis Nugraha, R. (2023). Implementasi cloud computing berbasis Software as a Service (SaaS) menggunakan OwnCloud untuk pengolahan data mahasiswa Sistem Informasi UINSU, 1(3).</li>
-    </ol>
+    <h2><em>10</em>Daftar Pustaka</h2>
+    <h3>A. Jurnal</h3>
+    <ul>
+      <li>An, M., Fan, Q., Yu, H., &amp; Zhao, H. (2023). Blockchain technology research and application: a systematic literature review and future trends. Journal of Data Science and Intelligent Systems, 4(1), 1–12. <a href="https://doi.org/10.47852/bonviewJDSIS32021403" target="_blank" rel="noopener">https://doi.org/10.47852/bonviewJDSIS32021403</a></li>
+      <li>Choudhary, A. (2024). Internet of Things: a comprehensive overview, architectures, applications, simulation tools, challenges and future directions. Discover Internet of Things, 4(1), 31. <a href="https://doi.org/10.1007/S43926-024-00084-3" target="_blank" rel="noopener">https://doi.org/10.1007/S43926-024-00084-3</a></li>
+      <li>Dhar, E., Upadhyay, U., Huang, Y., Uddin, M., Manias, G., Kyriazis, D., Wajid, U., AlShawaf, H., &amp; Syed Abdul, S. (2023). A scoping review to assess the effects of virtual reality in medical education and clinical care. Digital Health, 9. <a href="https://doi.org/10.1177/20552076231158022" target="_blank" rel="noopener">https://doi.org/10.1177/20552076231158022</a></li>
+      <li>JPTM UPR. (2026). Efektivitas Augmented Reality dan Virtual Reality pada Pendidikan Kejuruan: Systematic Literature Review. <a href="https://e-journal.upr.ac.id/index.php/JPTM/article/view/20666" target="_blank" rel="noopener">https://e-journal.upr.ac.id/index.php/JPTM/article/view/20666/8285</a></li>
+      <li>Koumpouros, Y. (2024). Revealing the true potential and prospects of augmented reality in education. Smart Learning Environments, 11(1), 2. <a href="https://doi.org/10.1186/S40561-023-00288-0" target="_blank" rel="noopener">https://doi.org/10.1186/S40561-023-00288-0</a></li>
+      <li>Kyaw, N., Gu, M., Croft, E., &amp; Cosgun, A. (2023). Comparing Usability of Augmented Reality and Virtual Reality for Creating Virtual Bounding Boxes of Real Objects. Applied Sciences, 13(21), 11693. <a href="https://doi.org/10.3390/APP132111693" target="_blank" rel="noopener">https://doi.org/10.3390/APP132111693</a></li>
+      <li>Li, B., &amp; Kumar, S. (2022). Managing Software-as-a-Service: Pricing and operations. Production and Operations Management, 31(6), 2588–2608. <a href="https://doi.org/10.1111/POMS.13729" target="_blank" rel="noopener">https://doi.org/10.1111/POMS.13729</a></li>
+      <li>Marougkas, A., Troussas, C., Krouska, A., &amp; Sgouropoulou, C. (2023). How personalized and effective is immersive virtual reality in education? A systematic literature review for the last decade. Multimedia Tools and Applications, 83(6), 18185–18233. <a href="https://doi.org/10.1007/S11042-023-15986-7" target="_blank" rel="noopener">https://doi.org/10.1007/S11042-023-15986-7</a></li>
+      <li>Rahman, S. M. M., Yii, K. J., Masli, E. K., &amp; Voon, M. L. (2024). The blockchain in the banking industry: a systematic review and bibliometric analysis. Cogent Business &amp; Management, 11(1). <a href="https://doi.org/10.1080/23311975.2024.2407681" target="_blank" rel="noopener">https://doi.org/10.1080/23311975.2024.2407681</a></li>
+      <li>Randhawa, R., &amp; Verma, M. (2023). A Comprehensive Review on Recent Advancements in the Field of Internet of Things, Its Challenges and Future Scope. Optoelectronics, Instrumentation and Data Processing, 59(1), 137–147. <a href="https://doi.org/10.3103/S8756699023010156" target="_blank" rel="noopener">https://doi.org/10.3103/S8756699023010156</a></li>
+      <li>Rani, P., Lamba, R., Ghantasala, G. Sp., Sachdeva, R. K., Sharma, R. R., Sungheetha, A., &amp; Bathla, P. (2025). A Review of Augmented Reality in Healthcare: Innovations and Challenges. Lecture Notes in Networks and Systems, 1325 LNNS, 427–436. <a href="https://doi.org/10.1007/978-981-96-4071-3_35" target="_blank" rel="noopener">https://doi.org/10.1007/978-981-96-4071-3_35</a></li>
+      <li>Syahfitri, A. (2025). Internet of Things (IoT), Sejarah, Teknologi, dan Penerapannya. Uranus: Jurnal Ilmiah Teknik Elektro, Sains Dan Informatika, 3(1), 113–120. <a href="https://doi.org/10.61132/uranus.v3i1.667" target="_blank" rel="noopener">https://doi.org/10.61132/uranus.v3i1.667</a></li>
+      <li>Zaki, A., Damanik, A. P., Syahnur, E. A., Yahya, H., Naufal, M., Hibrizi, F., &amp; Khalis Nugraha, R. (2023). Implementasi Cloud Computing Berbasis Software as a Service (SaaS) Menggunakan OwnCloud Untuk Pengolahan Data Mahasiswa Sistem Informasi UINSU (Vol. 1, Number 3). Online.</li>
+    </ul>
+    <h3>B. Buku</h3>
+    <ul>
+      <li>Augmented Reality (AR) dan Virtual Reality (VR) - Google Books. (2026). <a href="https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ?hl=id&amp;gbpv=1&amp;dq=CONTOH+PENERAPAN+AR&amp;pg=PA44&amp;printsec=frontcover" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      <li>Erwin, E., Datya, A. I., Nurohim, N., Sepriano, S., Waryono, W., Adhicandra, I., Budihartono, E., &amp; Purnawati, N. W. (2023). <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=93_QEAAAQBAJ&amp;oi=fnd&amp;pg=PA11&amp;dq=contoh+penerapan+iot+di+kehidupan+sehari+hari&amp;ots=QWGy1sp79F&amp;sig=uyO4B8jgEguQxWHZmc9YI_MRwto&amp;redir_esc=y#v=onepage&amp;q=contoh%20penerapan%20iot%20di%20kehidupan%20sehari%20hari&amp;f=false" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      <li>Lubis, M. A., Al Anshori, M. A. I., Khairunnisa, K., Ardiansyah, M., Schouten, F. S., Huda, M. M., Suardi, C., Arnomo, S. A., Nopriandi, H., &amp; Imandeka, E. (2025). <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=Xh9gEQAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=sejarah+blockchain&amp;ots=rA-ArkxSOo&amp;sig=USfkbnf19KwJxAtbOXnWauEtHso&amp;redir_esc=y#v=onepage&amp;q=sejarah%20blockchain&amp;f=false" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      <li>Sulianta, F. (2024). <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=2qwzEQAAQBAJ&amp;oi=fnd&amp;pg=PA1&amp;dq=contoh+penerapan+aplikasi+SaaS+&amp;ots=JkFuNVItfZ&amp;sig=gudKsmskfF0-D2cSljcGYeyF8dY&amp;redir_esc=y#v=onepage&amp;q&amp;f=false" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+    </ul>
+    <h3>C. Sumber Pendukung dari Web</h3>
+    <ul>
+      <li>Coinvestasi. (2022). 4 Jenis Blockchain yang Perlu Kamu Ketahui! <a href="https://coinvestasi.com/belajar/4-jenis-blockchain-yang-perlu-kamu-ketahui" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      <li>Dewaweb. (2026). Mengenal Apa itu SaaS &amp; Contoh Penerapannya dalam Aplikasi. <a href="https://blog.dewaweb.com/apa-itu-saas/#5_Alat_Desain_dan_Pemasaran" target="_blank" rel="noopener">https://blog.dewaweb.com/apa-itu-saas/#5_Alat_Desain_dan_Pemasaran</a></li>
+      <li>Hostinger. (2026). Apa itu SaaS? Penjelasan lengkap untuk pemula. <a href="https://www.hostinger.com/id/tutorial/apa-itu-saas/" target="_blank" rel="noopener">https://www.hostinger.com/id/tutorial/apa-itu-saas/</a></li>
+      <li>Nesabamedia. (2026). Pengertian VR (Virtual Reality) Beserta Sejarah dan Cara Kerjanya. <a href="https://www.nesabamedia.com/pengertian-vr-virtual-reality/#Cara_Kerja_Virtual_Reality_VR" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      <li>PT. Lintas Jaringan Nusantara. (2025). Apa Itu Augmented Reality, Sejarah Dan Cara Kerjanya. <a href="https://lintas.net.id/id/apa-itu-augmented-reality-sejarah-dan-cara-kerjanya/" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+    </ul>
   </section>
 
   <section class="topic" id="saran">
-    <h2><em>12</em>Kritik &amp; Saran</h2>
+    <h2><em>11</em>Kritik &amp; Saran</h2>
     <p>Ada masukan untuk blog ini? Kirim lewat form di bawah, ya, kawan!</p>
     <form action="https://formspree.io/f/myejdwwp" method="POST">
       <input type="text" name="nama" placeholder="Nama" required>
@@ -337,9 +446,8 @@ body.dark .acts div{background:#1d2b44;color:#9aa8bd}body.dark .acts div.on{back
       <button class="send" type="submit">Kirim Pesan ✉️</button>
     </form>
   </section>
-
-  <section class="topic" id="penulis">
-    <h2><em>13</em>Identitas Penulis</h2>
+<section class="topic" id="penulis">
+    <h2><em>12</em>Identitas Penulis</h2>
     <div class="tw"><table style="min-width:0">
       <tr><td><b>Nama</b></td><td>Rahmah Aulia Ramadhani (0702262068)</td></tr>
       <tr><td><b>Perguruan Tinggi</b></td><td>Universitas Islam Negeri Sumatera Utara</td></tr>
@@ -347,8 +455,7 @@ body.dark .acts div{background:#1d2b44;color:#9aa8bd}body.dark .acts div.on{back
       <tr><td><b>Program Studi</b></td><td>Sistem Informasi</td></tr>
       <tr><td><b>Mata Kuliah</b></td><td>Pengantar Teknologi Informasi</td></tr>
     </table></div>
-  </section>
-</main>
+  </section></main>
 
 <footer>© 2026 Rahmah Aulia Ramadhani &bull; Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara</footer>
 <div id="lb"><img alt=""></div>
@@ -371,12 +478,10 @@ const lb=document.getElementById('lb');
 document.querySelectorAll('figure img').forEach(i=>i.onclick=()=>{lb.firstChild.src=i.src;lb.style.display='flex'});
 lb.onclick=()=>lb.style.display='none';
 
-const W=['Internet of Things','Software as a Service','Blockchain','Virtual Reality','Augmented Reality'];let wi=0,ci=0,del=0;const tp=document.getElementById('tp');
-(function ty(){const w=W[wi];tp.textContent=w.slice(0,ci);if(!del&&ci<w.length)ci++;else if(!del){del=1;return setTimeout(ty,1400)}else if(ci>0)ci--;else{del=0;wi=(wi+1)%W.length}setTimeout(ty,del?40:90)})();
 const dm=document.getElementById('dm');
 function setDM(on){document.body.classList.toggle('dark',on);dm.textContent=on?'☀️ Mode':'🌙 Mode';try{localStorage.setItem('dm',on?1:0)}catch(e){}}
 dm.onclick=e=>{e.preventDefault();setDM(!document.body.classList.contains('dark'))};
-try{if(localStorage.getItem('dm')=='1')setDM(true)}catch(e){}
+try{if(localStorage.getItem('dm')==='0')setDM(false)}catch(e){}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.06});
 document.querySelectorAll('.card,.topic').forEach(e=>{e.classList.add('rv');io.observe(e)});
 const rg=document.getElementById('rg');rg.oninput=()=>rg.previousElementSibling.style.setProperty('--p',rg.value+'%');
@@ -403,12 +508,6 @@ vs.onpointerup=vs.onpointercancel=()=>{dg=null;vs.style.cursor='grab'};
 document.getElementById('vrl').onclick=()=>vset(vx+vs.clientWidth*.35);
 document.getElementById('vrr').onclick=()=>vset(vx-vs.clientWidth*.35);
 scene('angkasa');
-let cob='🛋️';const rm=document.getElementById('room'),rc=document.getElementById('arc'),arx=document.getElementById('arx');
-function cnt(){rc.textContent='Objek virtual: '+rm.querySelectorAll('.va').length}
-document.querySelectorAll('#artabs .pill').forEach(b=>b.onclick=()=>{cob=b.dataset.o;document.querySelectorAll('#artabs .pill').forEach(x=>x.classList.toggle('on',x===b))});
-rm.onclick=e=>{const r=rm.getBoundingClientRect(),n=document.createElement('span');n.className='va';n.textContent=cob;n.style.left=((e.clientX-r.left)/r.width*100)+'%';n.style.top=((e.clientY-r.top)/r.height*100)+'%';rm.appendChild(n);cnt()};
-arx.onclick=()=>{const off=rm.classList.toggle('off');arx.textContent=off?'AR: OFF':'AR: ON'};
-document.getElementById('arr').onclick=()=>{rm.querySelectorAll('.va').forEach(e=>e.remove());cnt()};
 
 const $=id=>document.getElementById(id);
 function setA(el,on,name,msg){el.className=on?'on':'';el.textContent=(on?'✅ ':'⏸️ ')+name+': '+msg}
@@ -428,6 +527,32 @@ const d=u*120000-1000000;let v=S<L?'☁️ Berlangganan lebih hemat '+rp(L-S)+' 
 v+=d>0?'Titik impas sekitar bulan ke-'+Math.ceil(u*2500000/d)+'. Sebelum itu SaaS lebih murah, sesudahnya lisensi lebih murah.':'Pada jumlah pengguna ini, SaaS selalu lebih murah menurut asumsi di atas.';
 $('sVerdict').textContent=v}
 ['us','bs'].forEach(i=>$(i).oninput=saas);saas();
+const cam=$('cam'),cv=$('cv'),cdemo=$('cdemo'),ov=$('ov'),fxl=$('fx');let stream=null,cfilt='none',fxT=null;
+const FL={normal:'none',vintage:'sepia(.6) contrast(1.1) saturate(1.3)',neon:'hue-rotate(250deg) saturate(2) contrast(1.1)',bw:'grayscale(1) contrast(1.2)',cerah:'brightness(1.15) saturate(1.25) contrast(1.05)',dreamy:'blur(1px) brightness(1.1) saturate(1.4)'};
+function setF(k){cfilt=FL[k];cv.style.filter=cfilt;cdemo.style.filter=cfilt;document.querySelectorAll('#flt .pill').forEach(b=>b.classList.toggle('on',b.dataset.f===k))}
+document.querySelectorAll('#flt .pill').forEach(b=>b.onclick=()=>setF(b.dataset.f));
+$('camOn').onclick=async()=>{
+if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;cv.style.display='none';cdemo.style.display='block';$('camOn').textContent='📷 Nyalakan kamera';$('camMsg').textContent='Mode demo (kamera dimatikan).';return}
+try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'},audio:false});cv.srcObject=stream;cv.style.display='block';cdemo.style.display='none';$('camOn').textContent='⏹️ Matikan kamera';$('camMsg').textContent='Kamera aktif. Posisikan wajah di dalam oval.'}
+catch(e){$('camMsg').textContent='Kamera tidak bisa dibuka (izin ditolak atau tidak tersedia), jadi memakai gambar demo.'}};
+const SP={'👑':[50,17],'🕶️':[50,42],'🎀':[68,15],'🌸':[30,18],'⭐':[22,35],'❤️':[78,42]};
+function addS(e){const s=document.createElement('span');s.className='stk';s.textContent=e;s.style.fontSize=(cam.clientWidth*.13)+'px';
+s.style.left=SP[e][0]+'%';s.style.top=SP[e][1]+'%';let d=null;
+s.onpointerdown=ev=>{d=1;try{s.setPointerCapture(ev.pointerId)}catch(x){}s.style.cursor='grabbing'};
+s.onpointermove=ev=>{if(!d)return;const r=cam.getBoundingClientRect();s.style.left=Math.max(0,Math.min(100,(ev.clientX-r.left)/r.width*100))+'%';s.style.top=Math.max(0,Math.min(100,(ev.clientY-r.top)/r.height*100))+'%'};
+s.onpointerup=s.onpointercancel=()=>{d=null;s.style.cursor='grab'};ov.appendChild(s)}
+document.querySelectorAll('#stks .pill').forEach(b=>b.onclick=()=>addS(b.dataset.e));
+$('stkClear').onclick=()=>{ov.innerHTML=''};
+function fxSet(k){clearInterval(fxT);fxl.innerHTML='';document.querySelectorAll('#fxs .pill').forEach(b=>b.classList.toggle('on',b.dataset.x===k));if(!k)return;
+fxT=setInterval(()=>{const p=document.createElement('span');p.textContent=k;p.style.left=Math.random()*96+'%';p.style.animationDuration=(3+Math.random()*3)+'s';p.style.fontSize=(14+Math.random()*16)+'px';fxl.appendChild(p);setTimeout(()=>p.remove(),6500)},350)}
+document.querySelectorAll('#fxs .pill').forEach(b=>b.onclick=()=>fxSet(b.dataset.x));
+$('shot').onclick=()=>{try{const W=cam.clientWidth,H=cam.clientHeight,c=document.createElement('canvas');c.width=W*2;c.height=H*2;const x=c.getContext('2d');x.scale(2,2);
+const live=stream&&cv.videoWidth,src=live?cv:cdemo,sw=live?cv.videoWidth:cdemo.naturalWidth,sh=live?cv.videoHeight:cdemo.naturalHeight,r=Math.max(W/sw,H/sh),dw=sw*r,dh=sh*r;
+x.save();x.filter=cfilt;if(live){x.translate(W,0);x.scale(-1,1)}x.drawImage(src,(W-dw)/2,(H-dh)/2,dw,dh);x.restore();
+x.filter='none';x.textAlign='center';x.textBaseline='middle';
+ov.querySelectorAll('.stk').forEach(s=>{x.font=s.style.fontSize+' serif';x.fillText(s.textContent,parseFloat(s.style.left)/100*W,parseFloat(s.style.top)/100*H)});
+const a=document.createElement('a');a.download='filter-ar.png';a.href=c.toDataURL('image/png');a.click()}
+catch(e){$('camMsg').textContent='Foto tidak bisa disimpan di mode ini (coba buka lewat alamat https atau nyalakan kamera).'}};
 </script>
 </body>
 </html>
